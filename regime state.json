@@ -1,98 +1,97 @@
 {
   "regime": {
-    "label": "risk-on",
-    "tally": "5-2",
+    "label": "risk-off",
+    "tally": "4-3",
     "drivers": [
-      "curve positive",
-      "VIX in contango",
-      "credit spreads tight",
-      "cyclicals leading",
-      "breadth broad"
+      "dollar strong",
+      "credit spreads widening",
+      "defensives leading",
+      "sentiment fear"
     ],
-    "on": 5,
-    "off": 2
+    "on": 3,
+    "off": 4
   },
   "components": {
     "curve": {
       "state": "normal",
       "vote": "on",
-      "detail": "10y-2y 0.22pp (2y 4.86, 10y 5.08)",
-      "asOfMs": 1796256000000,
+      "detail": "10y-2y 0.18pp (2y 4.83, 10y 5.01)",
+      "asOfMs": 1796688000000,
       "status": "ok",
       "raw": {
-        "spread": 0.22,
-        "y2": 4.86,
-        "y10": 5.08
+        "spread": 0.18,
+        "y2": 4.83,
+        "y10": 5.01
       }
     },
     "dollar": {
       "state": "above 20d avg",
       "vote": "off",
-      "detail": "DXY 104.92 vs 20d avg 103.7",
-      "asOfMs": 1796360400000,
+      "detail": "DXY 104.75 vs 20d avg 103.97",
+      "asOfMs": 1796706000000,
       "status": "ok",
       "raw": {
-        "last": 104.92,
-        "avg": 103.7,
-        "gap": 1.22
+        "last": 104.75,
+        "avg": 103.97,
+        "gap": 0.77
       }
     },
     "vol": {
       "state": "contango",
       "vote": "on",
-      "detail": "VIX 20.3 vs VIX3M 21.63",
-      "asOfMs": 1796394600000,
+      "detail": "VIX 21.83 vs VIX3M 22.82",
+      "asOfMs": 1796740200000,
       "status": "ok",
       "raw": {
-        "vix": 20.3,
-        "vix3m": 21.63,
-        "diff": -1.33
+        "vix": 21.83,
+        "vix3m": 22.82,
+        "diff": -0.99
       }
     },
     "credit": {
-      "state": "below 20-obs avg",
-      "vote": "on",
-      "detail": "HY spread 3.48pp vs 20-obs avg 3.5pp (as of 2026-12-03)",
-      "asOfMs": 1796256000000,
+      "state": "above 20-obs avg",
+      "vote": "off",
+      "detail": "HY spread 3.63pp vs 20-obs avg 3.52pp (as of 2026-12-07)",
+      "asOfMs": 1796601600000,
       "status": "ok",
       "raw": {
-        "spread": 3.48,
-        "avg": 3.5,
+        "spread": 3.63,
+        "avg": 3.52,
         "newHigh": false
       }
     },
     "rotation": {
-      "state": "cyclicals leading",
-      "vote": "on",
-      "detail": "defensives 5d 0.3% vs others 0.6%",
-      "asOfMs": 1796394600000,
+      "state": "defensives leading",
+      "vote": "off",
+      "detail": "defensives 5d 1.6% vs others -1%",
+      "asOfMs": 1796740200000,
       "status": "ok",
       "raw": {
-        "defMedPct": 0.3,
-        "othMedPct": 0.6,
-        "diffPct": -0.3
+        "defMedPct": 1.6,
+        "othMedPct": -1,
+        "diffPct": 2.6
       }
     },
     "breadth": {
       "state": "above 20d avg",
       "vote": "on",
-      "detail": "RSP/SPY 0.3013 vs 20d avg 0.2962",
-      "asOfMs": 1796394600000,
+      "detail": "RSP/SPY 0.3007 vs 20d avg 0.297",
+      "asOfMs": 1796740200000,
       "status": "ok",
       "raw": {
-        "ratio": 0.3013,
-        "avg": 0.2962,
-        "gap": 0.0051
+        "ratio": 0.3007,
+        "avg": 0.297,
+        "gap": 0.0037
       }
     },
     "sentiment": {
       "state": "fear",
       "vote": "off",
-      "detail": "Fear&Greed 41 (fear)",
-      "asOfMs": 1796412800000,
+      "detail": "Fear&Greed 31 (fear)",
+      "asOfMs": 1796766894000,
       "status": "ok",
       "raw": {
-        "score": 41,
+        "score": 31,
         "rating": "fear"
       }
     }
@@ -101,24 +100,24 @@
     "overnight": [
       {
         "name": "Nikkei",
-        "pct": 1.6,
-        "asOfMs": 1796256000000
-      },
-      {
-        "name": "DAX",
-        "pct": 0.4,
-        "asOfMs": 1796371200000
+        "pct": -0.5,
+        "asOfMs": 1796601600000
       },
       {
         "name": "Hang Seng",
-        "pct": -0.6,
-        "asOfMs": 1796261400000
+        "pct": 0.4,
+        "asOfMs": 1796607000000
+      },
+      {
+        "name": "DAX",
+        "pct": -0.2,
+        "asOfMs": 1796716800000
       }
     ],
     "rates": {
-      "impliedRate": 4.32,
-      "changeBp": -24.3,
-      "asOfMs": 1796360400000
+      "impliedRate": 4.17,
+      "changeBp": -9.2,
+      "asOfMs": 1796706000000
     }
   },
   "stress": {
@@ -128,21 +127,6 @@
   },
   "macroSeen": [],
   "changeLog": [
-    {
-      "ts": 1782222214053,
-      "kind": "STRESS",
-      "line": "STRESS VIX backwardation | VIX 20.21 vs VIX3M 19.57"
-    },
-    {
-      "ts": 1782231339246,
-      "kind": "REGIME",
-      "line": "REGIME vol backwardation -> contango"
-    },
-    {
-      "ts": 1782231339246,
-      "kind": "REGIME-FLIP",
-      "line": "REGIME-FLIP risk-off -> risk-on · 4-3 · drivers: curve positive, VIX in contango, credit spreads tight, breadth broad"
-    },
     {
       "ts": 1782231339246,
       "kind": "STRESS-CLEAR",
@@ -1127,9 +1111,24 @@
       "ts": 1796412975495,
       "kind": "STRESS-CLEAR",
       "line": "STRESS-CLEAR vixBackwardation"
+    },
+    {
+      "ts": 1796767988843,
+      "kind": "REGIME",
+      "line": "REGIME credit below 20-obs avg -> above 20-obs avg"
+    },
+    {
+      "ts": 1796767988843,
+      "kind": "REGIME",
+      "line": "REGIME rotation cyclicals leading -> defensives leading"
+    },
+    {
+      "ts": 1796767988843,
+      "kind": "REGIME-FLIP",
+      "line": "REGIME-FLIP risk-on -> risk-off · 4-3 · drivers: dollar strong, credit spreads widening, defensives leading, sentiment fear"
     }
   ],
   "lastDigestMs": 1781235171800,
   "primed": true,
-  "updatedMs": 1796412975495
+  "updatedMs": 1796767988843
 }
