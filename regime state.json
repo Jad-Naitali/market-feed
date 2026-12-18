@@ -22,25 +22,25 @@
     "dollar": {
       "state": "above 20d avg",
       "vote": "off",
-      "detail": "DXY 106.31 vs 20d avg 104.97",
+      "detail": "DXY 106.33 vs 20d avg 104.97",
       "asOfMs": 1797570000000,
       "status": "ok",
       "raw": {
-        "last": 106.31,
+        "last": 106.33,
         "avg": 104.97,
-        "gap": 1.34
+        "gap": 1.36
       }
     },
     "vol": {
       "state": "contango",
       "vote": "on",
-      "detail": "VIX 18.23 vs VIX3M 20.96",
+      "detail": "VIX 17.5 vs VIX3M 20.34",
       "asOfMs": 1797604200000,
       "status": "ok",
       "raw": {
-        "vix": 18.23,
-        "vix3m": 20.96,
-        "diff": -2.73
+        "vix": 17.5,
+        "vix3m": 20.34,
+        "diff": -2.84
       }
     },
     "credit": {
@@ -54,35 +54,35 @@
     "rotation": {
       "state": "cyclicals leading",
       "vote": "on",
-      "detail": "defensives 5d 0.5% vs others 2.3%",
+      "detail": "defensives 5d -0.2% vs others 2%",
       "asOfMs": 1797604200000,
       "status": "ok",
       "raw": {
-        "defMedPct": 0.5,
-        "othMedPct": 2.3,
-        "diffPct": -1.8
+        "defMedPct": -0.2,
+        "othMedPct": 2,
+        "diffPct": -2.1
       }
     },
     "breadth": {
       "state": "below 20d avg",
       "vote": "off",
-      "detail": "RSP/SPY 0.2975 vs 20d avg 0.2993",
+      "detail": "RSP/SPY 0.2963 vs 20d avg 0.2992",
       "asOfMs": 1797604200000,
       "status": "ok",
       "raw": {
-        "ratio": 0.2975,
-        "avg": 0.2993,
-        "gap": -0.0018
+        "ratio": 0.2963,
+        "avg": 0.2992,
+        "gap": -0.0029
       }
     },
     "sentiment": {
       "state": "fear",
       "vote": "off",
-      "detail": "Fear&Greed 41 (fear)",
-      "asOfMs": 1797611730000,
+      "detail": "Fear&Greed 40 (fear)",
+      "asOfMs": 1797626730000,
       "status": "ok",
       "raw": {
-        "score": 41,
+        "score": 40,
         "rating": "fear"
       }
     }
@@ -90,14 +90,14 @@
   "context": {
     "overnight": [
       {
-        "name": "Hang Seng",
-        "pct": -0.4,
-        "asOfMs": 1797471000000
-      },
-      {
         "name": "DAX",
         "pct": 1.1,
         "asOfMs": 1797580800000
+      },
+      {
+        "name": "Hang Seng",
+        "pct": -0.4,
+        "asOfMs": 1797471000000
       },
       {
         "name": "Nikkei",
@@ -106,8 +106,8 @@
       }
     ],
     "rates": {
-      "impliedRate": 4.54,
-      "changeBp": -47.5,
+      "impliedRate": 4.53,
+      "changeBp": -46.5,
       "asOfMs": 1797570000000
     }
   },
@@ -1121,5 +1121,5 @@
   ],
   "lastDigestMs": 1781235171800,
   "primed": true,
-  "updatedMs": 1797611854258
+  "updatedMs": 1797626985540
 }
