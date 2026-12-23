@@ -1,46 +1,46 @@
 {
- "generatedAt": "Dec 23, 2026, 12:43 PM ET",
- "generatedAtMs": 1798047831371,
+ "generatedAt": "Dec 23, 2026, 5:15 PM ET",
+ "generatedAtMs": 1798064121669,
  "marketOpen": true,
  "snapshot": {
-  "asOfET": "2026-12-23 12:00 ET",
-  "pricesAsOf": "Dec 23, 2026, 12:43 PM ET",
+  "asOfET": "2026-12-23 17:00 ET",
+  "pricesAsOf": "Dec 23, 2026, 5:15 PM ET",
   "marketState": {
    "futures": [
     {
      "name": "S&P 500 (ES)",
-     "value": 7404.5,
-     "change": 0.3,
+     "value": 7453.25,
+     "change": 0.9,
      "invert": false
     },
     {
      "name": "Nasdaq 100 (NQ)",
-     "value": 27957.25,
-     "change": 0.5,
+     "value": 28198.5,
+     "change": 1.4,
      "invert": false
     },
     {
      "name": "VIX",
-     "value": 16.25,
-     "change": -6.3,
+     "value": 15.68,
+     "change": -9.6,
      "invert": true
     }
    ],
    "benchmarks": [
     {
      "ticker": "SPY",
-     "pct": 0
+     "pct": 0.4
     },
     {
      "ticker": "QQQ",
-     "pct": -0.6
+     "pct": -0.1
     }
    ],
    "putCall": null
   },
   "gauges": {
    "cnn": {
-    "score": 50,
+    "score": 49,
     "rating": "neutral",
     "prevClose": 44,
     "prevWeek": 28,
@@ -85,11 +85,11 @@
   ]
  },
  "mood": {
-  "composite": 42.2,
+  "composite": 41.9,
   "components": [
    {
     "name": "CNN Fear & Greed",
-    "value": 50
+    "value": 49
    },
    {
     "name": "Crypto Fear & Greed",
@@ -119,19 +119,19 @@
     "name": "curve",
     "vote": "on",
     "state": "normal",
-    "detail": "10y-2y 0.17pp (2y 4.85, 10y 5.02)"
+    "detail": "10y-2y 0.17pp (2y 4.86, 10y 5.03)"
    },
    {
     "name": "dollar",
     "vote": "off",
     "state": "above 20d avg",
-    "detail": "DXY 106.36 vs 20d avg 105.19"
+    "detail": "DXY 106.35 vs 20d avg 105.18"
    },
    {
     "name": "vol",
     "vote": "on",
     "state": "contango",
-    "detail": "VIX 16.25 vs VIX3M 19.59"
+    "detail": "VIX 15.68 vs VIX3M 19.16"
    },
    {
     "name": "credit",
@@ -143,19 +143,19 @@
     "name": "rotation",
     "vote": "on",
     "state": "cyclicals leading",
-    "detail": "defensives 5d 2.1% vs others 5.2%"
+    "detail": "defensives 5d 2.2% vs others 5.5%"
    },
    {
     "name": "breadth",
     "vote": "off",
     "state": "below 20d avg",
-    "detail": "RSP/SPY 0.2943 vs 20d avg 0.2988"
+    "detail": "RSP/SPY 0.2942 vs 20d avg 0.2988"
    },
    {
     "name": "sentiment",
     "vote": "abstain",
     "state": "neutral",
-    "detail": "Fear&Greed 50 (neutral)"
+    "detail": "Fear&Greed 49 (neutral)"
    }
   ]
  },
@@ -164,13 +164,13 @@
    "ticker": "BTC",
    "section": "crypto",
    "class": "crypto",
-   "pct": -2.1,
-   "last": 46968.2,
+   "pct": -1.6,
+   "last": 47213.3,
    "newsCount": 10,
    "latestNews": {
-    "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters - CNBC",
-    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSkkzRG9nZ2MyUm83ejA5OWM2VnVWejk5d0FiRzFySFhWeWcwYUMtUXN2MnpXemVzcGF2cGdHbjZ3bnZjcXNjU3FJTmhhM2pzUFh2Y2lXWmZzekpqZlJKeGtVZEFNWThXb1VRN2xRU1h2UzUzOElYcHo1bEpPSm5lZlBLeTYwNEZraDdpR1oxV0pkajRGLUpHUHptWjVsdE1KV0xQR2hVRdIBrAFBVV95cUxQY1NOZlUwRmxGbG56aUFsOTEycmp2UE5XMHVJZllmUmJVRnpSR0tYdWJXeDc3X0JvTE01WjBTblZueDZZRmNncm1ROUNFNGVzbC1wM0lMNHkwY0J2d3VqNHoxQldjNVlmM0QwRXVTZjJodS1HSElzSGIzTHE2SWRJT3FkZGpMNUE2YW1RaGVCa2tvbFR5RkNxNlVWMkpvMk1CZHUyeEpUUnhXX0pJ?oc=5",
-    "time": "6:17 PM"
+    "title": "Bitcoin Rallies After Anthropic Research on Quantum Threat - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSkxJNE9DejlfVFpoUDdmREIxdGhUTzhmQlk0MGtTd2RoeVQ5VHJzMXVtdlZnaHJkYmRjd3NacTlMQ0RVbWtTTGVmZFU1dlBJd1locnE4T2FDQnkzTzhseEt0aDNuLWxOY2wyVWZGeXBvdldYcUMwRkpaU2hiNWtGTzh6aTlQZm9TTTIxU1FEX1RtVFJxbndEdmVwUTJuMjlpaV9ETUpzTFZMWTA?oc=5",
+    "time": "4:16 AM"
    },
    "latestPost": null,
    "latestFiling": null,
@@ -180,9 +180,9 @@
    "ticker": "CIFR",
    "section": "trading",
    "class": "equity",
-   "pct": -8.9,
-   "last": 6.7,
-   "newsCount": 4,
+   "pct": -6.1,
+   "last": 6.9,
+   "newsCount": 3,
    "latestNews": {
     "title": "Is Cipher Digital Stock Riskier Than You Think? - Trefis",
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTU04eVU1b05ZNVlnbmROc3NFcjhicS1PaHdkRHlzQ2FKT2VjeHQ0TkE1VWp0YzBKR3EtUWlWVFVSVFRmaEJCVVBPRlB4Njk3V1BJMmxVVlhVSkNGaFpndHlPNkJXNjBWRDlUUFlJMDJDNm1LRk5lN3d5a3h1bVYtS19HVjNNSEMyVkc0Z00xUktjNWxQZ04ydUEyLTZDYnZhT0ZzQW1PMG42eUk?oc=5",
@@ -201,13 +201,13 @@
    "ticker": "IREN",
    "section": "trading",
    "class": "equity",
-   "pct": -8.4,
-   "last": 12.4,
-   "newsCount": 15,
+   "pct": -6.3,
+   "last": 12.7,
+   "newsCount": 14,
    "latestNews": {
-    "title": "IREN Sinks 10% as Chip Bill Targets GPU Rentals: China Warns U.S. Is “Hurting Itself” - TIKR.com",
-    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdTBpZDdFVmZsR0xzSFpXT01DLTBEd29hVGxrSFR3OHhJWnRNc1B1ODdYZkZoQUZSZXBXVV9jMHVrYTFsdW9nTjBVcHpmSkZQRFNVcnk3TWh6ZEU0bDJuTTU3SmVLa01xWmhmQ3JBclpfbjZYZGZvWDNXc2ZpNjRYT01lMEp4TmxRaEliSWVtR1JVNllEQWJzMjJHRlpUX19XOFVuLTBFekxNQQ?oc=5",
-    "time": "12:56 PM"
+    "title": "IREN Has Ugly Balance-Sheet Headlines and Loud Critics—I’m Buying Anyway - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTDByR0hKdGFWSkdtRHFTVUQwOXF5c0Y3c3ZSSUZyUHBtTC1sSlJwcXZkMGxsZGhZSUlobGVoRkhYOXRKeGxDN2g0QWZPT1BhT3BtTE81aEMwNVZuelJtb2cwZHNGUVcyYnFOYUVmRzV4Qy1XS0NFQWlhZ1dneHhfcERPUnFINVdtemt3cjE1OFFrU2xwMnpYejNESmQxLU0?oc=5",
+    "time": "10:40 AM"
    },
    "latestPost": null,
    "latestFiling": {
@@ -222,13 +222,13 @@
    "ticker": "NBIS",
    "section": "trading",
    "class": "equity",
-   "pct": -5.6,
-   "last": 93.8,
+   "pct": -4.1,
+   "last": 95.3,
    "newsCount": 13,
    "latestNews": {
-    "title": "Nebius: Bulls And Bears Are Further Apart Than Ever - Seeking Alpha",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTlJLVlRKYThadGVIaDdrWHc5cHJ3Um1WMDk1QzJDb2g4aXpTNTYyMUxuU2t6eE0wajdpM3V2eG1DdjlZS3h4M001c2pzdEJ0ZHlhc2RqbWpFXzVqVkI3OW9JdjVGU3V6U21sOUZjRHVET0VsSnFMNUJ6bnNrMkdrbWhCbFl4U1VZRHQ5SXZkV2c1dTVVUXc?oc=5",
-    "time": "4:02 AM"
+    "title": "Nebius Stock (NBIS) Is a Buy for the Billions It May Never Have to Borrow - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZHc5MlVpc1BfZ0ZlSEJaUi1NRzhjRXZWMFNWOUpxNktaZ3BoZENXV3FrQWlSbWpkMl81SWNnbWpOT28tZjA2UXdSaW16NTVYQWNOQzBkSmNMZmxqdWZCd09xdVJrazg4V2t4Q2hpWVRGVlB0d2MzR25ETVdVTHhtVmZiai03N245QzJJQmpaSmxwMTlRNTJtenNEQQ?oc=5",
+    "time": "3:07 PM"
    },
    "latestPost": null,
    "latestFiling": {
@@ -243,13 +243,13 @@
    "ticker": "AMD",
    "section": "trading",
    "class": "equity",
-   "pct": -5.5,
-   "last": 477.4,
+   "pct": -3.4,
+   "last": 487.6,
    "newsCount": 18,
    "latestNews": {
-    "title": "AMD Could Win Big Even if It Never Becomes the Next Nvidia - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa25EbnRkaVJBTFBZQ3BwWG9rQUlzWk5ta0N1aE1najN5Z21ySEJLOVB5WmdSQmpicklwRGFDelVsMXdWS2pYQlN0YkhrRmxZcl9NVkdaUnJoZFpuSDBIUU4tQ3JLa1E5cE13cjRIV3VYWnRuSVBFanZVZnpZbndFTzVEZFpWbkk0eU1QSkdnQVk?oc=5",
-    "time": "10:33 AM"
+    "title": "AMD Stock Is Heading to $648 as Data Center Growth Accelerates - Barchart.com",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMHZXakp3MzdiVUI5cnJESDJsb01ySlFFLW1XM2hyOUM2aExhWUgyMWsxbW5McmhzbkVyOUZXZEV2cklGSXp2MjVZbW45US1YMk41Tm56ZFIwSWFDTEJaV3VMLXlqLUVKQTJIX0tObGVCaVNra2FYV3RPQnRsLUFBY3lPLXVSWnFVS3lBMjMzeVRZWlBTTDRpWS01MlcxMGVBZ0J6NEtpRzY?oc=5",
+    "time": "7:55 AM"
    },
    "latestPost": null,
    "latestFiling": null,
@@ -259,13 +259,13 @@
    "ticker": "APLD",
    "section": "trading",
    "class": "equity",
-   "pct": -3.4,
-   "last": 11,
-   "newsCount": 11,
+   "pct": 1.8,
+   "last": 11.6,
+   "newsCount": 9,
    "latestNews": {
-    "title": "Applied Digital Stock In Focus As AI Tenant Funding And Chip Rules Shift - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNDNhUHBnb19uc2tNLXhPUmxNSzlvVDV4OGw5TEVNYm14QmwzNjNlYTR6bjI3NGFhWE1kVGRwYUFMSlpnLTZsM2hEZU9udlZaREcxb19mRDRrWEk4Y2JrU0tmdnJjQVNQbkE3amhYNExRVFZIVDhPWDdkcGFRMVdVWHBpekZiSFo4UGJYMTNVRDZ4SDZ4QWY5bkFJUQ?oc=5",
-    "time": "4:10 AM"
+    "title": "Applied Digital: A Compelling Entry Point After The AI Rout (Rating Upgrade) (NASDAQ:APLD) - Seeking Alpha",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMnAwX293dDlCa1VwckwxeXNwVG12YUg0V3N5MzM3WmlEQjVYWHRoSHlDdmtMTzhBT1V5LUpTa3ROaEFMemJVR0VZcW14eThhRkVUbDBUVkxhVjkyaXQtM0ZRODk2OVVTbnpUbW5hTmFGTmtuMzhBRXdEMWlkVU5ObEVDOWw3bWxaNGM3S1FzaFZTVEpMS3d6aXR3RHBVWExwNXM5cnZ2SjVYd2FDNDBHaXN4SUE?oc=5",
+    "time": "12:27 PM"
    },
    "latestPost": null,
    "latestFiling": {
@@ -280,9 +280,9 @@
    "ticker": "WULF",
    "section": "trading",
    "class": "equity",
-   "pct": -2.9,
-   "last": 10.1,
-   "newsCount": 3,
+   "pct": 1,
+   "last": 10.5,
+   "newsCount": 2,
    "latestNews": {
     "title": "TeraWulf (WULF) Shares Just Moved, So What Is Going On? - Simply Wall St",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdmZfaHE2S1FhemJNa0pORkhjX3lxS1poYkVFcjcxQ1E5ZUJQNmxvWC1mdDdDcFNDTm9sc3NTZzBYYktlbDNRSzN3cjl1d2JOQ2djQThwWlNxNEloaGFPN29LMDhDUTZBQl9iUXdXWmpwSW5mYkl0OU93Q1NDczR0ODhSYmhnTGpPUjFsN3c1cGMzdzlUU3BJX0NLQ2hSbWNFcDJqQklUdXJTbjFRUGhTT0xCRHJpZlI3NHfSAb8BQVVfeXFMUGpDS21vcXdLVWJvLWV0Q2RMbnRyZ1pHMXNTb0RZUDJhc1VWMXA1SmNyS29IWjNRd2tKcWEyMHNkMlprTkFicWlXRDBqeHJRR2dob3FrRWpJaVB0dGZ3YmVlajc4YUVZY1VBRjlQMUxucjJqR1pkakRxVEN3cWQ4SG5wTjQxMmdad05GQjZnRC1EOHZwS1dLSDhDRnhPWkJPRl9YQXp1WHVSc2laV3RYSEQtQWNMVUNyeU9OTjF3ZWM?oc=5",
@@ -301,8 +301,8 @@
    "ticker": "IBRX",
    "section": "trading",
    "class": "equity",
-   "pct": -3.2,
-   "last": 3.8,
+   "pct": -2.8,
+   "last": 3.9,
    "newsCount": 2,
    "latestNews": {
     "title": "ImmunityBio, Inc. (IBRX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
@@ -317,13 +317,13 @@
    "ticker": "NUAI",
    "section": "trading",
    "class": "equity",
-   "pct": 9.8,
-   "last": 5.5,
-   "newsCount": 15,
+   "pct": 14.4,
+   "last": 5.7,
+   "newsCount": 16,
    "latestNews": {
-    "title": "NUAI Stock Rallies After New Era Energy Signs $5.2B AI Data Center Lease – Tenant Is ‘Likely Anthropic,’ Says Analyst - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQZFlYM3l0NnpFRFpjb3JZTDVxOWhjaXEwaHlOTXk4WHk1NWc0b0k2VngxbXFtZnMybFdhSVNpRkljcTBTZ0xhb01oa1ZDN3RULVVLbzNfcEw5bnMzZ1ZtR3RHSGlNaXN1Ulgyc1JPNkJhdW9TMWoycDRtNlNSemRENDRJQjlHdTVKeWFXRDNIc1pMNnJJRi1UenNzRzRTYThKUktYZXQwLVozMWxZVTV4bE4yQVRxazFucUhobGtYT1dPeGQyZzNHeVZDcVYxbUlNTzJlazBwZHdIRS0xbUQwWXNBLWlBOWppM01ENHowYnpWVzBVMUdFanI0NkhlWGNJRWc?oc=5",
-    "time": "11:06 AM"
+    "title": "NUAI Stock Rallies After New Era Energy Signs $5.2B AI Data Center Lease – Tenant Is ‘Likely Anthropic,’ Says Analyst - Stocktwits",
+    "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOTmJWUEQ4NUlZLTJWZ2dSTk9tcG41bC1US0hZVUxmaHpoUzUtTGhGcHJGbnN4MmtQcFlVc3VpRGt0T25Eb01GQ1RPMl8yNHhGb21rMFBTam5abm5fSHUzOE1xXzFKUU9pdXVteEJIWGhfV1NwazdqNWhiNkJqeTYxUTFxUWQ5SHk0SXItTzQtbk1aWncybk8zdEE5dnE4LU1EQ090ZlJzVlotYlNXVEZTaXdySFVEd2EwV1B4YzZFS0dobWFqQVdIam5ycTlqZUYtcTdNRXUydDN4YWM1TnlzTU1LWGd0N01XREpXR21SbDcySkRTd0lMSF85cUpmUG9PX051QlB5Q0lMaXBzVEtjak1reU5ya085?oc=5",
+    "time": "11:12 AM"
    },
    "latestPost": null,
    "latestFiling": {
@@ -338,9 +338,9 @@
    "ticker": "CLSK",
    "section": "trading",
    "class": "equity",
-   "pct": -4.6,
-   "last": 4.9,
-   "newsCount": 5,
+   "pct": -2.7,
+   "last": 5,
+   "newsCount": 2,
    "latestNews": {
     "title": "CleanSpark Is Decoupling From Bitcoin As It Sells Half Its Holdings - Seeking Alpha",
     "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVU5abHJ2WEdDajBrQm1IdGpidS1rUUhrTzdaQy13T1JJWGEzMlJXdmt2OVlyYkZ3QW1mb0ZFTURtUlJYTGVNMlZuM3A0Ym1USTFHREtSYmpLR1ZNNDRocDUyTXZjWGVGNHItLWpTbkthQlQ2eHRmbDRVeXkxRjNKZ3ZKRHlCclZFSTYtWUdiTTBZZHE2NnFVcFZiZEE2WG5wVjJOWHVpRQ?oc=5",
@@ -359,13 +359,13 @@
    "ticker": "ASST",
    "section": "trading",
    "class": "equity",
-   "pct": 17.1,
-   "last": 11,
-   "newsCount": 1,
+   "pct": 20.4,
+   "last": 11.3,
+   "newsCount": 3,
    "latestNews": {
-    "title": "Bitcoin Rallies After Anthropic Research on Quantum Threat",
-    "link": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rallies-anthropic-research-quantum-055708069.html?.tsrc=rss",
-    "time": "12:57 AM"
+    "title": "Strive, Inc. (ASST) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KOEt5RVRRWWN4YjlsLXhYbXhMMjlSVnpSOVVuOFRrM3Y2OU54R2dCd3R6T01Rem9xUEtNajBqeXpmVVZEbzlzVlhnNjhSMDRzd0E?oc=5",
+    "time": "3:37 AM"
    },
    "latestPost": null,
    "latestFiling": null,
@@ -375,13 +375,13 @@
    "ticker": "ABVX",
    "section": "trading",
    "class": "equity",
-   "pct": 6.2,
-   "last": 80.8,
-   "newsCount": 1,
+   "pct": 7.6,
+   "last": 81.9,
+   "newsCount": 4,
    "latestNews": {
-    "title": "European Equities Traded in the US as American Depositary Receipts Higher Wednesday",
-    "link": "https://finance.yahoo.com/markets/world-indices/articles/european-equities-traded-us-american-162207024.html?.tsrc=rss",
-    "time": "11:22 AM"
+    "title": "Abivax Submits New Drug Application to U.S. FDA for Obefazimod for the Treatment of Ulcerative Colitis - Quantisnow",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTU1lT09lVzNFU3FBZlNjSWtPaGU1Q2VHbEszaTRTWmFwd2JjcG0yb2FtdTJYaUtuS0ZMYjFHVy1OQThsejFrM2tLSGtPUmpfRkVPeTZHVnFuSEhlMV9sSTBZZ0x6V3JISGpPeXFMUUdZS2I0T0RuZVR1REpaQm12R0VRdlBUTDJjZi0yN3JWb1A1TUNKMkFoSXBQeW5vZUtMalgyV0Z3?oc=5",
+    "time": "4:11 PM"
    },
    "latestPost": null,
    "latestFiling": null,
@@ -391,9 +391,9 @@
    "ticker": "MLYS",
    "section": "trading",
    "class": "equity",
-   "pct": -0.9,
-   "last": 13.6,
-   "newsCount": 14,
+   "pct": -1,
+   "last": 13.5,
+   "newsCount": 10,
    "latestNews": {
     "title": "Mineralys Therapeutics (MLYS) Shares Dropped, So What Is Drawing Attention Now? - Yahoo Finance",
     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSGFoOHRnR1NnbDdaa05GNmo5Q2xyb25IUXRNUEtmaG1OUjEtNnVqYzFoVlEtR0F6QnZVbXZCUHJTV09UVG9ZRGtnSzlzRGwtSlZPcG9zbWNXRVVvUHJpdjhOZjA1QldQc2tlZE9uS3RsMjZNTWFueHQ3SzQwTUxGX1l1aW5zTGt4V0N0Ym5zdW10NTFyY2MtR2FQMW94ZDNBTHhQZVlB?oc=5",
@@ -407,13 +407,13 @@
    "ticker": "NVDA",
    "section": "macro",
    "class": "equity",
-   "pct": -2.6,
-   "last": 137.8,
+   "pct": -0.4,
+   "last": 140.8,
    "newsCount": 18,
    "latestNews": {
-    "title": "Nvidia stock extends losses as S&P cuts chip giant's credit rating - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXVidVdkY1ZVVE9GWFhOVjRJSEhuSVg5WkdNTG80bnZlX2k5ekdNWmpOanhOQUh0WXo5dFdvcUg0SEt0UzNUMzM3ZHJmR3RDdXNqcTdEeWtZczRxQ3hQNjZPR0drTWxMbXlfcUtibWF6MHh1V2c5WXhTT1Q3RzgwN2t1c3Jla2syRkREdlh5WEpTUTE0NnRyLVp6WkJNdkw5a00zUGZNZUV3TUZJNXJmRm9GT2NRQzhLRzl0X1Nn?oc=5",
-    "time": "12:51 PM"
+    "title": "Nvidia, SpaceX Reportedly Draw Closer To $250B Chip Deal - SPCX, NVDA Stocks Gain Premarket - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQkw1cDE1SmR2Z0dCNTNnX3VsQkh3ZHNyTVprN1dranJscmw0RHJfNXI1WktpZWJGMkhkOHZHaXljOUJrWVc2aFRpTmdYTjg2OVljVmtyN01EWU1zS0g4aEtuaUlvcU5DVXlybkxEemx1UWpqZVNfTGNRRjV3SFdRQzlXdEZGcDIyU29iNUMwUWdvN3hGNWYwVEc4Y2xKSXVNMHc?oc=5",
+    "time": "7:47 AM"
    },
    "latestPost": null,
    "latestFiling": null,
@@ -423,13 +423,13 @@
    "ticker": "XRP",
    "section": "macro",
    "class": "crypto",
-   "pct": -1.8,
+   "pct": -0.4,
    "last": 0.8,
    "newsCount": 10,
    "latestNews": {
-    "title": "Ripple's David Schwartz Revives the $589 XRP Meme - Coinpaper",
-    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ05VaUVMbHkxNG81S19FRFRFbmRmRWJXSnR4a1Jadk56Tm9rSEZ2S0EyZzlqcXIxb0dVNm9qWHJ3STQ4SjJSbjdGZ2xkN05JWTBlVFNKckJQNzZBOVBnZnZRS3cxUjZJQnZmSkx1eXF0aEE0clRRcERQTEFfTGQ2OV9B?oc=5",
-    "time": "4:50 PM"
+    "title": "Charles Schwab Calls XRP a “Show-Me Story.” What Would Change Its View? - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR3dkUFNZazctQzkyanF6YlY0WC1YcTR2cGIwN01aMjlnb0JiMGtLeHdQTG5ZYUdicXlVeE1UeGFjY1ZldERKdWlXcXRTWHk5YnlGNzZ1cWtsQnNheVFRTENWTlM0WXJIdm53X2ZSdmxLMmc4cVRpdjZsQ2wwc0kzd3R1Rk1lTmlUd0Q2TnZfcXlwclpCa2hqVHhn?oc=5",
+    "time": "4:32 PM"
    },
    "latestPost": null,
    "latestFiling": null,
@@ -439,8 +439,8 @@
    "ticker": "TSSI",
    "section": "macro",
    "class": "equity",
-   "pct": -5.7,
-   "last": 5.5,
+   "pct": -6.4,
+   "last": 5.4,
    "newsCount": 0,
    "latestNews": null,
    "latestPost": null,
@@ -451,13 +451,13 @@
    "ticker": "RKLB",
    "section": "macro",
    "class": "equity",
-   "pct": -7.5,
-   "last": 56.6,
+   "pct": -6.1,
+   "last": 57.4,
    "newsCount": 18,
    "latestNews": {
-    "title": "Rocket Lab Is Down 8% Today and 19% This Year as Space Stocks Slide. What Will It Take to Get RKLB Stock Back to $70? - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWFFGVlQ0MFhMUkRmUnRFeDBFekQyZHdNaDBpSzU3dG9FdHJ1TG41RjFkV0hDcDlKOGplTG5yeEVYcVNhWENwOXpSM3JUemNib1h0blBmbFk5UE5Wd0J5TWFKUk9GdEg2V01NMjZmM01OZzl3NENHdmR5N1ItUDFQSHhKcG8wYkFfTFYtSjA0Y1VaUQ?oc=5",
-    "time": "1:56 PM"
+    "title": "What Next For Rocket Lab Stock After The Drop? - Trefis",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcS1qNDBVQzdPeVJXWmhlajE0VjVZbjlGUy1aNGxUY0tlQVlrcHN3U0FNWmtEejZBVkFET1czajNQT1VBc21WNFdoc0ZmaU1aQ3NzZVVXdkdwQmdJbVkxWmZheVZiS0NoVmttYVowRWUxcFpHTFNoM09wQWNKY1hhdEZhSEpXWGVvU2pfcUF4OFFmU01DMWZZQUp6SjUzcEhhcmFJdjY0OVpOdw?oc=5",
+    "time": "8:04 AM"
    },
    "latestPost": null,
    "latestFiling": null,
@@ -467,13 +467,13 @@
    "ticker": "PLTR",
    "section": "macro",
    "class": "equity",
-   "pct": 0.1,
-   "last": 207.3,
-   "newsCount": 17,
+   "pct": 0.4,
+   "last": 207.8,
+   "newsCount": 18,
    "latestNews": {
-    "title": "What's Going On With Palantir Technologies Stock Wednesday? - Benzinga",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcEFKbkp3UzkyaC1VcnMxUVp4Zlc2SzUyelcwLVdpbGliZDVqaUVLRUR2MzR2S2I5ckh2WDdkRXZLUGxGQmwzc0JFZy1DT2pZc1ZzQzdMdHJ2dHRlSjRLdHdfTXI5V01wMFFaQU9LeE93OVFkZl8wbmp3WlVPWEdHbjBNU1ZRU2N1azNRVnRYbGl2Tkxyc2FWS2hpT2dCeDBaYnB3SENFRDdkYUhsSy12V3Jn?oc=5",
-    "time": "6:55 AM"
+    "title": "PLTR Stock Nears Record High — Palantir’s European AI Ambitions Reportedly Face A Trust Test - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONmxKUkNUUmx1WEtVemUwLTNOenU3V0hqTnQ4a0JlRmQzbGpFeTZkWHMyWDc2a0R5N0Z4NlJSMFc0ZnA5WTlrRFFxaTEtTXFKNFB3aktkalNWN0tvUzVybUlDU0FWNXdXRTZmMGg0SU5nOUJkZlZaWkljWk1qc3ZFR3BfWmp3dGhWRGRRQ0h6LU9BZ2F0S3Vr?oc=5",
+    "time": "4:26 AM"
    },
    "latestPost": null,
    "latestFiling": null,
@@ -483,13 +483,13 @@
    "ticker": "MSFT",
    "section": "macro",
    "class": "equity",
-   "pct": -0.1,
-   "last": 458.1,
+   "pct": 0.3,
+   "last": 460.2,
    "newsCount": 13,
    "latestNews": {
-    "title": "Microsoft Stock (NASDAQ:MSFT) Slips amid Suggestions to Reinstall Windows After December Update Failures - TipRanks",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPd1N4dTU5dldVZkhKZ3l2d1VYWTdKeWd3ZG5aUjhvcnhNSi1ZV0s4anBMSHUtaHdFZHNPZDUtRGtpcGVtUFdYOWExT3ZDTVpvZGFuRTE2bWZ2cFhid3BxYnY5M1dKUWNwTWNrZWMwTkRvWFRLUkxXcjI0UE92dmszdzFpUlB4akhCbnFTbEh5eF9vOXQ1eThQY2JGelZYeXhkcy1PR2FRWlY3YUJ5OVFycUV5N0Nad09WRGdfT3IydzlRdkc3cFZ4cEdTWQ?oc=5",
-    "time": "1:09 PM"
+    "title": "Microsoft Plans for Office’s Future in an AI World, Microsoft Stock (NASDAQ:MSFT) Slips - TipRanks",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRG4tY3R6M2VVdkl6RGdmMk5yczZqRjlXcURVTEI5Q1lqYzhDLWZCSEZHeGxUS1czamo5UDh3Z2VTREt5aGZuaVFtRVRUajNTWVlxM1lNeC0wLUZTcVB5SzZuaTJhcWkycHI2dm5BMS1zZWkyRWhQWGZEZ0Q1V1lKNzVSZlFQVTljcFB0akNrVEs0T1UzdG9XRlZLMlEtam4wcGlHZWJ6QUdQTS1SYl8xNEVn?oc=5",
+    "time": "1:12 PM"
    },
    "latestPost": null,
    "latestFiling": null,
@@ -499,13 +499,13 @@
    "ticker": "HIMS",
    "section": "macro",
    "class": "equity",
-   "pct": -2.9,
-   "last": 13.1,
+   "pct": -1,
+   "last": 13.4,
    "newsCount": 4,
    "latestNews": {
-    "title": "Hims & Hers Soars 12% in a Week as It Adds Apple Health and Novo’s Glemway. Time to Buy? - TIKR.com",
-    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pZGZuYzNPSkl4R2VQWllIUWJqUk43UWd5WEhTdUVtdURvSVRubkRJVG1DSTNrM3E0ZFlOWUZsLUltS3Zsc3FrWWRSRTR0STBXWnhlOUJ6NW1NRllrUUtwY2ttUGJSb0NlRUVQVmJoUQ?oc=5",
-    "time": "12:46 PM"
+    "title": "Will Hims & Hers Health stock avoid breaking $12.35 support amid downside risk? - Traders Union",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNREFyVTVMZ0o2ZFpDY01wVEpvdUFyS0tJOUNBNnJ2LTdOUzZZOUlhYkhybUs1MjM2UzQ5QVZvc0R5YlRYR1U1YnFiTjNzX3lzSFpzMlFpZ0tkS3hCU21QY3ZzUnlhSXRnbllsZFpMb25HTUpBdUdRTGJFM0RjUGV1ZUU4Q2lUUEdUVXJF?oc=5",
+    "time": "10:18 AM"
    },
    "latestPost": null,
    "latestFiling": null,
@@ -515,13 +515,13 @@
    "ticker": "GOOGL",
    "section": "macro",
    "class": "equity",
-   "pct": -0.5,
-   "last": 288.8,
-   "newsCount": 18,
+   "pct": -0.3,
+   "last": 289.4,
+   "newsCount": 17,
    "latestNews": {
-    "title": "What's Going On With Alphabet Stock Today? - Benzinga",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS1JRYUQyaGdtbUlFUGJwVzFnVFpNYk1pWTNEaWNabGVoRGVwVVQ2SnJhYmltU0ZZZmc5Wmt3dFo0LWtyYU1KTGFnWkZXWXhKZ1I5NUJNblg0MEJyODVBbkdWZXY1SS12STUxR2VlM3Flb3Rpbm5jaXhEb0hXdi1iQTB1ejZaQk5odkRYTFRXeU1CcENyTmRONXVzaEZKRlV3azhsODFR?oc=5",
-    "time": "12:56 PM"
+    "title": "Alphabet's Gemini Rally Fades: What's Going On? - Benzinga",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMUNYV25DOGdsX21aZ3NVaWRNdEg3OXNTZ0ZlWUR2djYxNUFhMnJDZjZ1QWhWLVZwOGhMSGRUYkRHVldFc0k0UDRoTzdqTHJJRWZoRFg4aG5GbTQtc3RPeXBPSEloeDRfbWFuT3M3b0dhSVN1bFlLTHpoT29xRTJNRGNmUEtQb0Znd25URkkzelRpWXFYTXBNdG1tcTBHbHhpaGtiR3FNSQ?oc=5",
+    "time": "12:28 PM"
    },
    "latestPost": null,
    "latestFiling": null,
@@ -531,8 +531,8 @@
    "ticker": "GOLD",
    "section": "macro",
    "class": "commodity",
-   "pct": 0.3,
-   "last": 3616.6,
+   "pct": 0.9,
+   "last": 3641.4,
    "newsCount": 10,
    "latestNews": {
     "title": "Gold price dips to $3,574/oz as U.S. new home sales fall 11.1% in November - Kitco",
@@ -547,8 +547,8 @@
    "ticker": "BRENT",
    "section": "macro",
    "class": "commodity",
-   "pct": -5.6,
-   "last": 88.6,
+   "pct": -6,
+   "last": 88.3,
    "newsCount": 10,
    "latestNews": {
     "title": "Iran's Oil Blockade Could Reignite the War, DBS Warns - Crude Oil Prices Today | OilPrice.com",
@@ -563,13 +563,13 @@
    "ticker": "USOIL",
    "section": "macro",
    "class": "commodity",
-   "pct": -3.6,
-   "last": 81.3,
+   "pct": -3.7,
+   "last": 81.2,
    "newsCount": 10,
    "latestNews": {
-    "title": "OPEC Loses Its Grip on Oil Markets After Iran War - Crude Oil Prices Today | OilPrice.com",
-    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVmViWC1XejhHOUlNWEMxQl92MW5rcmd1aEp5b3VBZFlmcFVnM1locjBhb3QzQjVYNTFzb2Y5SERwbGcxZTJTcW4zcy1RbzNMeWFtNHdCQTg1VEdvYThSaE5lV3lKY0NzbVdhQmxEUVdjNWpJTU9yLXFVYnJ2cTFETFZSZU5IY19RaUlmdUdkdXVTQWhYVTdJ0gGcAUFVX3lxTFBuUHF0ZkhEUEtQTHdPblZKblRXV0NIMzQ3eE41QWNyT2d5Z1dYWE83M3FmRkRBVkZBdmR6cDY0cTR5TjN2cnJfRUxncHlicjZDMDJKUTc5eVR4emNTX0FUS1JUeUZQbFJfN1JaYll1QnVxNDNTcE45bWFWOURMMnM2cVhFaVhFdy03OFBBVmpRX0Q1cmlpcVRONXRuOQ?oc=5",
-    "time": "4:00 PM"
+    "title": "Iran's Oil Blockade Could Reignite the War, DBS Warns - Crude Oil Prices Today | OilPrice.com",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa2xfRTZJRi1CUzhLTnNHZ0FiREYxS0VNLTJCQ19jamxlYmdXa0h4Z0pEaU1Ub3hKTUFuUDJxTzMxa2lqc2hPZElVeEJ4SERCODJHOWczVnducS12RkdDcDhOak1iTW00cF9JV0xFMlZacTdpLUN0QUUzMl91QzJpcU1zb0xJQnpSVkRhZzI5V1Q4eWY0a1Fna203WS15VmpGOXYwVG5tX1gxaU3SAbABQVVfeXFMUHhYOTlTVTRaR0JOWklRdHc0a2RBQk5xeDQwT01oWlNKMEUzekpIV2gwWVJzTXRfdWNwSUp0bjJ3NXljNkxqaXRjMmtraUN1RWxlTGtXRW1aOFpwZlg4ZThOdmliZHk0bnBMLUNYWjZVWU1kblZrYmVOVzU2M204WFFtWHlseXhEOF84R3IwNG1tc2REM1FPSm9BTFplVk5VZnlRTG1UYkx5LTVzSmI1U0c?oc=5",
+    "time": "9:00 AM"
    },
    "latestPost": null,
    "latestFiling": null,
@@ -577,6 +577,281 @@
   }
  ],
  "events": [
+  {
+   "id": "48e36aec8507",
+   "type": "news",
+   "symbol": "AMD",
+   "section": "trading",
+   "time": 1798063740000,
+   "timeLabel": "5:09 PM",
+   "source": "",
+   "text": "Advanced Micro Devices (NASDAQ:AMD) Stock Jumps 2.5% After Analyst Upgrade - MarketBeat",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTS03Y2Rqc2hWcExHVjRlTG1SbHFuR0FvUE1sMmdZTEE0RHhxSGxtQnl6TlFsM1BXTldnVUVoSzJoSDRpYmhiOTdab3M1ZVVsMnhhekd1X04tWVFyZWNQSG5RQ0ZNVHBsQXFkcEk5ZUE2cHpfYl9VRXVqY1ZWZzFxVWl6NmVyMWVLWTJWLUZQaVFoNmM3c3J6bXVhYWlnQkMxRVRMaUU0QmY4dkpBQ0s5RjlnaEZRS3VUUHVfRFlKdDJwNTZZaS1wRWRR?oc=5"
+  },
+  {
+   "id": "0885eb4a6d67",
+   "type": "news",
+   "symbol": "ABVX",
+   "section": "trading",
+   "time": 1798060260000,
+   "timeLabel": "4:11 PM",
+   "source": "",
+   "text": "Abivax Submits New Drug Application to U.S. FDA for Obefazimod for the Treatment of Ulcerative Colitis - Quantisnow",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTU1lT09lVzNFU3FBZlNjSWtPaGU1Q2VHbEszaTRTWmFwd2JjcG0yb2FtdTJYaUtuS0ZMYjFHVy1OQThsejFrM2tLSGtPUmpfRkVPeTZHVnFuSEhlMV9sSTBZZ0x6V3JISGpPeXFMUUdZS2I0T0RuZVR1REpaQm12R0VRdlBUTDJjZi0yN3JWb1A1TUNKMkFoSXBQeW5vZUtMalgyV0Z3?oc=5"
+  },
+  {
+   "id": "fd4199c5ef0d",
+   "type": "news",
+   "symbol": "IREN",
+   "section": "trading",
+   "time": 1798058280000,
+   "timeLabel": "3:38 PM",
+   "source": "",
+   "text": "Wall Street Sees 339% Upside for IREN Despite Funding Risks - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcHBmU2pzRnBpdzZTbmozdnpDdDFhSEtrMjFOQlg4WE8xS29sa1JIcUxJaDBKbVU2aE8wVHJzc0lTQjd3RHBHblAxUlhkek5zZ2RlYWxEcFJ2MUliblJCUzlGYWhxSl9VXzU2RmxRWTRKTEoyTGFLNTdrdHQyaEtrUENtd0lOZ21CQXlCcG9jMnlzVlpGNnIw?oc=5"
+  },
+  {
+   "id": "d29aa34de86d",
+   "type": "news",
+   "symbol": "APLD",
+   "section": "trading",
+   "time": 1798056540000,
+   "timeLabel": "3:09 PM",
+   "source": "",
+   "text": "CoreWeave Soars 7% as Altimeter’s Brad Gerstner Buys Back In: “Too Cheap to Ignore”",
+   "url": "https://www.tikr.com/blog/coreweave-soars-7-as-altimeters-brad-gerstner-buys-back-in-too-cheap-to-ignore?ref=yahoofinance&tlnk=yf-261223-w6hjmffw&.tsrc=rss"
+  },
+  {
+   "id": "a6bd8c870f00",
+   "type": "news",
+   "symbol": "NBIS",
+   "section": "trading",
+   "time": 1798056420000,
+   "timeLabel": "3:07 PM",
+   "source": "",
+   "text": "Nebius Stock (NBIS) Is a Buy for the Billions It May Never Have to Borrow - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZHc5MlVpc1BfZ0ZlSEJaUi1NRzhjRXZWMFNWOUpxNktaZ3BoZENXV3FrQWlSbWpkMl81SWNnbWpOT28tZjA2UXdSaW16NTVYQWNOQzBkSmNMZmxqdWZCd09xdVJrazg4V2t4Q2hpWVRGVlB0d2MzR25ETVdVTHhtVmZiai03N245QzJJQmpaSmxwMTlRNTJtenNEQQ?oc=5"
+  },
+  {
+   "id": "55e5e888e2ab",
+   "type": "news",
+   "symbol": "AMD",
+   "section": "trading",
+   "time": 1798056180000,
+   "timeLabel": "3:03 PM",
+   "source": "",
+   "text": "Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOclVERkoxV2VMSGlhX2JLcWtUT2pzUnpIdndyRW1Yc2pfbGpiZnVnVExfTlI1SUNLT0pBdTNadG9XMEpmcEs0UlY1aUxOWEh5ai1XYTloemI0dU9nYUt2UDNOMWc2dWNtclRXUXh2R082bVRwRUNoclB5bUVnM3VESC1vZU5kVUEweWRlZjFVMjhOZw?oc=5"
+  },
+  {
+   "id": "4cb006344849",
+   "type": "news",
+   "symbol": "WULF",
+   "section": "trading",
+   "time": 1798056120000,
+   "timeLabel": "3:02 PM",
+   "source": "",
+   "text": "SpaceX’s Musk on Anthropic: “Doesn’t Sound Like the Humans Are Fully in Control.” It Pays SpaceX $1.25 Billion a Month",
+   "url": "https://www.tikr.com/blog/spacexs-musk-on-anthropic-doesnt-sound-like-the-humans-are-fully-in-control-it-pays-spacex-1-25-billion-a-month?ref=yahoofinance&tlnk=yf-261223-v2x8jrhv&.tsrc=rss"
+  },
+  {
+   "id": "82c44400b56c",
+   "type": "news",
+   "symbol": "MSFT",
+   "section": "macro",
+   "time": 1798052400000,
+   "timeLabel": "2:00 PM",
+   "source": "",
+   "text": "EXCLUSIVE: Microsoft-Backed Chip CEO Says US Is ‘Hamstringing’ Itself on AI Data Centers in Race With China",
+   "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64416466/us-china-ai-data-centers?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss"
+  },
+  {
+   "id": "e9a4c041bd7a",
+   "type": "news",
+   "symbol": "NBIS",
+   "section": "trading",
+   "time": 1798051980000,
+   "timeLabel": "1:53 PM",
+   "source": "",
+   "text": "Cathie Wood’s ARK Holds Anthropic in Four Funds. Today ANT Is Jumping 10% as VanEck’s Matthew Sigel Ties It to a $5.2 Billion Data Center Lease",
+   "url": "https://247wallst.com/investing/2026/12/23/cathie-woods-ark-holds-anthropic-in-four-funds-today-ant-is-jumping-10-as-vanecks-matthew-sigel-ties-it-to-a-5-2-billion-data-center-lease/?.tsrc=rss"
+  },
+  {
+   "id": "f12c6d1d48c9",
+   "type": "news",
+   "symbol": "AMD",
+   "section": "trading",
+   "time": 1798048200000,
+   "timeLabel": "12:50 PM",
+   "source": "",
+   "text": "AMD CEO Lisa Su Sold $16 Million of Stock Last Week. Shares Have Climbed 14% in a Week and Are Up 121% This Year - 24/7 Wall St.",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNY0xodWFjSFdIY0g4cFQwZ21scmlqS0t1endCSm1nNE4yRUh1UXUwS3F2X2k0ZzVRU3gtVDFWZ3RkYW52Sm5mSkNQZ2h3WjVDd2UycDVzdTZXQ2hvTmlUcGNsWEk3ZzJSQ1p1WlFLRVppWEVQVDNmbmJ3TDhYTDFpWHFTeGFqM2VidjFWbWFTMDh2WFY2eWdPdkNPblNaX05CaEV6RjZjbU1ZQTdRLVNiejhKal9EMGhibnlXanh5Z09FUXdpMVdkTDJLZk9JRkRkTF9RUno5cUpzMG1XcFhfRUZ4THFHNEk?oc=5"
+  },
+  {
+   "id": "e01f1167cfa6",
+   "type": "news",
+   "symbol": "ABVX",
+   "section": "trading",
+   "time": 1798047960000,
+   "timeLabel": "12:46 PM",
+   "source": "",
+   "text": "Abivax (NASDAQ:ABVX) Stock Jumps 3.6% - Here's Why - MarketBeat",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVHJlQWRQTE9yWWlURk5OZ0xYY2FOR0ZXMGpRLXh5aVE3YjRUc3czWWFCcGpscFVLSGNyaG9vRkpaM25Rb0JIblRmRmdtTHBWbVAwcTdiUUJVWjZlSFNPV2pLbFRFem5fM1NjUVhyVW9Zdm1PTXo2M1BLcjkySlhPdUJPam5RZUJOVWdYWWxqTXA1UmZ3NDlVdVF5N1otcDdVOG5uak5R?oc=5"
+  },
+  {
+   "id": "c8edcf5310a9",
+   "type": "news",
+   "symbol": "MSFT",
+   "section": "macro",
+   "time": 1798047660000,
+   "timeLabel": "12:41 PM",
+   "source": "",
+   "text": "Microsoft Corporation (MSFT) Is Expanding Its AI Infrastructure as Azure Growth Accelerates",
+   "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-corporation-msft-expanding-ai-174154091.html?.tsrc=rss"
+  },
+  {
+   "id": "a094be44e6c1",
+   "type": "news",
+   "symbol": "AMD",
+   "section": "trading",
+   "time": 1798045080000,
+   "timeLabel": "11:58 AM",
+   "source": "",
+   "text": "AMD and the race to build the chips behind artificial intelligence - Post Independent",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMThyNVVqUzlnangyV3pnY0Frc0RFZlF1VE90cHZDMXNVN2IzeXlrc3Jjd2Z0dkxCRW1CbkFjNzdhaXF4TmdUX2FEZzE5UFZXaEdkLWdkbndMbVB6WDczMGpwYXFzSWZoVDF2NTJtRFZBYWhhM3E2dnZtNEhVcG1WWUxuaV9Ual9INTFDaW8tR0ZmS1VHZVlwMWFJUl95NEg0TE9Za21hMjR2djg?oc=5"
+  },
+  {
+   "id": "848b6f0fef95",
+   "type": "news",
+   "symbol": "AMD",
+   "section": "trading",
+   "time": 1798043520000,
+   "timeLabel": "11:32 AM",
+   "source": "",
+   "text": "AMD Stock Forecast: Tight CPU Supply Meets Export-Control Risks - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOblNSdWtsZzVTazYtSGtQLWtjVTVvS3FTMHRLSG1kVHU1dkpXMFdDN1JGTTd1NHc2cUs5VndWNm1BOVJlX1JDNzlJMW5sMWhoRTNmbzIwLUV3aGg4QmRhRkpCUm1waF9kdUhBczBpZDZDeWdZZDEzbVlsVE9lWTlYZmc2ci1WNWNISjJFcXZBRzVNdHp5X1lzemdvUV9iQlE1eXlUb3JMdkhLbWp6Ul9GTm1LNGNuTno4dHhpMjZB?oc=5"
+  },
+  {
+   "id": "5d0a28c1bf67",
+   "type": "news",
+   "symbol": "NUAI",
+   "section": "trading",
+   "time": 1798042320000,
+   "timeLabel": "11:12 AM",
+   "source": "",
+   "text": "NUAI Stock Rallies After New Era Energy Signs $5.2B AI Data Center Lease – Tenant Is ‘Likely Anthropic,’ Says Analyst - Stocktwits",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOTmJWUEQ4NUlZLTJWZ2dSTk9tcG41bC1US0hZVUxmaHpoUzUtTGhGcHJGbnN4MmtQcFlVc3VpRGt0T25Eb01GQ1RPMl8yNHhGb21rMFBTam5abm5fSHUzOE1xXzFKUU9pdXVteEJIWGhfV1NwazdqNWhiNkJqeTYxUTFxUWQ5SHk0SXItTzQtbk1aWncybk8zdEE5dnE4LU1EQ090ZlJzVlotYlNXVEZTaXdySFVEd2EwV1B4YzZFS0dobWFqQVdIam5ycTlqZUYtcTdNRXUydDN4YWM1TnlzTU1LWGd0N01XREpXR21SbDcySkRTd0lMSF85cUpmUG9PX051QlB5Q0lMaXBzVEtjak1reU5ya085?oc=5"
+  },
+  {
+   "id": "7407f6aa537e",
+   "type": "news",
+   "symbol": "IREN",
+   "section": "trading",
+   "time": 1798040400000,
+   "timeLabel": "10:40 AM",
+   "source": "",
+   "text": "IREN Has Ugly Balance-Sheet Headlines and Loud Critics—I’m Buying Anyway - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTDByR0hKdGFWSkdtRHFTVUQwOXF5c0Y3c3ZSSUZyUHBtTC1sSlJwcXZkMGxsZGhZSUlobGVoRkhYOXRKeGxDN2g0QWZPT1BhT3BtTE81aEMwNVZuelJtb2cwZHNGUVcyYnFOYUVmRzV4Qy1XS0NFQWlhZ1dneHhfcERPUnFINVdtemt3cjE1OFFrU2xwMnpYejNESmQxLU0?oc=5"
+  },
+  {
+   "id": "03b9dcddcfc0",
+   "type": "news",
+   "symbol": "IREN",
+   "section": "trading",
+   "time": 1798039380000,
+   "timeLabel": "10:23 AM",
+   "source": "",
+   "text": "S&P Cuts Nvidia’s Credit Rating Over Its Leadership. That’s Bad Timing for Nvidia’s Plan to Own and Rent Its GPUs",
+   "url": "https://www.tikr.com/blog/sp-cuts-nvidias-credit-rating-over-its-leadership-thats-bad-timing-for-nvidias-plan-to-own-and-rent-its-gpus?ref=yahoofinance&tlnk=yf-261223-xr29xv4p&.tsrc=rss"
+  },
+  {
+   "id": "18d6e0cef297",
+   "type": "news",
+   "symbol": "IREN",
+   "section": "trading",
+   "time": 1798037880000,
+   "timeLabel": "9:58 AM",
+   "source": "",
+   "text": "Iren Is Down Over 80% From Its High. Here's What Has to Happen for the Stock to Double in 2027. - The Globe and Mail",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNOVlEckFQeEoxRXMzNHhqWF8yX3J6Y3pLaF9aaldSQ01YbldYWHVrUkRJQWNZVTZSN0hwRFBVV3VsSEZNMFM3dWphZkNRSUctQ2prdHlKYjFWSnRRZnJOclFGOGxnY2Z2UHUxNkJZRnFKSVVlRzA5ellYYThvVWlha0VNSF9aamItQ2NVY3VVNEtiMWZtZG5kMk5EQ1BXSDI0V3lfUHJrcTFnRlVqUHZZYU9lQnJDQXhxWTBkeU5VQUNDVERWRjdYT1BiYUtOYzY3c2RrUkdwempxRGpvTVBLUzFoblBTWVppM0tXY0g3dVItVnQxRThNeEY1eFJtY1N5SmpyWkJEY2pCZw?oc=5"
+  },
+  {
+   "id": "a1ac3aa845b7",
+   "type": "news",
+   "symbol": "NUAI",
+   "section": "trading",
+   "time": 1798035720000,
+   "timeLabel": "9:22 AM",
+   "source": "",
+   "text": "New Era Lands $5.2 Billion AI Deal in Texas, Stock Jumps - TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNjFlLTdjaXM1UE5YTkRCcy1CUl9Wb0RSc3hsbHFiUUM3Zml6dVc4bi0wY0lSdm1VNm5ZeWlwZ19TdHJBUGxDQnRUS0JQV3VhNnp3bC02MVRXNXRfTGg0d3RYOTA5cGEwbHNHS25XdDhZaDlIeEtpdnJBN1I1cjN0RlpDeThtZGI3eE5JTVdMelY4Umt2ODVycGxhYWxiT2VCZ2RKSHdDbUtpV1NRaXpGYlNibw?oc=5"
+  },
+  {
+   "id": "59d68377bc2f",
+   "type": "news",
+   "symbol": "AMD",
+   "section": "trading",
+   "time": 1798033800000,
+   "timeLabel": "8:50 AM",
+   "source": "",
+   "text": "Why Is AMD Stock Falling? - Yahoo Finance",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNDZ0MG5ncW1Wa0lNeGdHdW5kME03M3JTd1JTVTFVM3pISUZWaUFUR3AzaHZoMFpEcjhuckRZVkR3VW00QkNibFR1YURYQ2E5aUpHQS04c2FGRnRZYUo0a1BsR280QXdWc3AxVjlid2J5TFNZdW5NZmlEYmdSTHRWWHNxc2RVbDNXNnY1R3B2OA?oc=5"
+  },
+  {
+   "id": "6068381494d0",
+   "type": "news",
+   "symbol": "IREN",
+   "section": "trading",
+   "time": 1798032660000,
+   "timeLabel": "8:31 AM",
+   "source": "",
+   "text": "Analysts Still Given IREN Stock a Strong Buy Rating with 339% Upside as $20.3B AI Backlog Dwarfs Market Cap of $5.7B - TipRanks",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ0lWeVpkNWY2MlFJa0stZkFobW53REJ1RFh2MWhteUFNLV9JdlVPQVRKYnA1R1dJU1A0RUdtNjdNNVJheEpEcHQ3YTZSZE5qbm9pMXNQZTVBV0xfR2dmSUl4dkZmaVlyalg0QUgxcmU5dlVZR0NBcUJzdnBiMExYRklXWjVncFJjNVZaZnNTc1l1d3lheHo4RjFSb09LelhjMDRJSmhUVDJ6b01nNk1zaW5Sdy1BZkxwWVA4dndEMWRPei1rMzBaUHNYRHV5N211QUtKYg?oc=5"
+  },
+  {
+   "id": "2250e88a2249",
+   "type": "news",
+   "symbol": "NBIS",
+   "section": "trading",
+   "time": 1798029960000,
+   "timeLabel": "7:46 AM",
+   "source": "",
+   "text": "Why 1 Veteran Analyst Downgraded Nebius Stock and Slashed Its Price Target for 2027",
+   "url": "https://www.barchart.com/story/news/9410486/why-1-veteran-analyst-downgraded-nebius-stock-and-slashed-its-price-target-for-2027?.tsrc=rss"
+  },
+  {
+   "id": "0b97b20aee21",
+   "type": "news",
+   "symbol": "APLD",
+   "section": "trading",
+   "time": 1798024800000,
+   "timeLabel": "6:20 AM",
+   "source": "",
+   "text": "Is Cipher Digital Stock Riskier Than You Think?",
+   "url": "https://www.trefis.com/stock/cifr/articles/637879/is-cipher-digital-stock-riskier-than-you-think/2026-12-23?.tsrc=rss"
+  },
+  {
+   "id": "0c3566745e7e",
+   "type": "news",
+   "symbol": "ASST",
+   "section": "trading",
+   "time": 1798015020000,
+   "timeLabel": "3:37 AM",
+   "source": "",
+   "text": "Strive, Inc. (ASST) Stock Price, News, Quote & History - Yahoo! Finance Canada",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KOEt5RVRRWWN4YjlsLXhYbXhMMjlSVnpSOVVuOFRrM3Y2OU54R2dCd3R6T01Rem9xUEtNajBqeXpmVVZEbzlzVlhnNjhSMDRzd0E?oc=5"
+  },
+  {
+   "id": "99669aa63e24",
+   "type": "news",
+   "symbol": "NUAI",
+   "section": "trading",
+   "time": 1798009980000,
+   "timeLabel": "2:13 AM",
+   "source": "",
+   "text": "NUAI Dec 2026 6.500 call (NUAI261224C00006500) stock price, news, quote and history - Yahoo Finance Singapore",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNQmtUNElncjdXcVk4UTI4SDR6SGp4Yzd1WlJBbkV2Vjc0bTEzZ054TXhiWWdSZ1dtb1BSMjVUbU9KQUtrLWdTemc1THJGdkxMOW90YzV5RU5qUGc1Z2x1b29sUTV2dw?oc=5"
+  },
   {
    "id": "01e38329b5c0",
    "type": "news",
@@ -1225,337 +1500,9 @@
    "source": "",
    "text": "NUAI Dec 2026 6.500 put (NUAI261218P00006500) interactive stock chart - Yahoo Finance UK",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mMzhyWjlwb3pDb3NUeURvV2pJZlJJS2x0eHlnN2NLUFNaNnFQNmNuZHYzMlU0eGVPU2FGWDZpRlMxRlNvMTZ3LTRhdkVHV1J5VE9Bc3lGTHZlX1pleUtpQXlEQXZneTU4bTFJaGln?oc=5"
-  },
-  {
-   "id": "1a057ed92a4e",
-   "type": "news",
-   "symbol": "NUAI",
-   "section": "trading",
-   "time": 1797550380000,
-   "timeLabel": "6:33 PM",
-   "source": "",
-   "text": "NUAI Dec 2026 1.500 call (NUAI261218C00001500) stock price, news, quote and history - Yahoo Finance UK",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Wc2ZLLUQ4RldIZ2d0ZW5mT1lYakhpaGY3Rm5qYkFMdS1PWVdqREwtWW5vOHFNVldUbGg2N1NnekJpbFNqb1V3NmxtRFQ4anlmOU1KNVBPandWLWNYczV4d1gzOE9nUQ?oc=5"
-  },
-  {
-   "id": "3d1b4d970b72",
-   "type": "news",
-   "symbol": "IREN",
-   "section": "trading",
-   "time": 1797538200000,
-   "timeLabel": "3:10 PM",
-   "source": "",
-   "text": "IREN (IREN) Put Its First Managed AI Capacity Into Service - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVVQ5Y3JLV1RzbUZYQXpUaTBHbjAyTTF4a19LQUN1Y3o2dmFXV1Jsb2lMaWxCdlJtZ2piNXdxZWRQblgwQkRwLXNHd0tLeFNOejJIeTA5a3QxY2JfV2RxQ3haOTIwQ3Y5QXd0T3lqcjNIV1h2NDVKQlRCZXZQOWw1RG80SGZkMzctWHVacDFnLUM2UXJ3dXc?oc=5"
-  },
-  {
-   "id": "46e3f7b102d7",
-   "type": "news",
-   "symbol": "CLSK",
-   "section": "trading",
-   "time": 1797538140000,
-   "timeLabel": "3:09 PM",
-   "source": "",
-   "text": "Is CleanSpark (CLSK) Undervalued On Its Texas Base Load Approval? - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSmFNQXpqaWhYcW03WWZlOWVqNGtSSUR0NGh2eEh0Rk5nVE9BeG5nZzJkM2lFM0lib0ZFS1liSjFwck5aVnNtSWc5T2dKaXlxSTBkcFB1X29rMDIwbFB4UU0zZDRpbENZdlhUR3AzOHJqWFItSWdQXzR6b2J2bHZubzc0UmYydExHVnloYmhNZGlUalZPU0ZNRzZfRFBPZnh6bGt1OTln?oc=5"
-  },
-  {
-   "id": "f5607d8ab9e9",
-   "type": "news",
-   "symbol": "NBIS",
-   "section": "trading",
-   "time": 1797533220000,
-   "timeLabel": "1:47 PM",
-   "source": "",
-   "text": "Could Nebius Group (NASDAQ:NBIS) Bounce Back 10.45% Following a USD 16.1 Billion Debt Concern? - kalkine.ca",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONGdIdEktb2pmblNGS29Od25BOFpCLXF5XzJqV3JFQ1JrXzk2OXVyQ1ZHRjdzNUttaUNuc00tVGlOYWVzX1cwLW5uaXdSNFR6SkhxUHE3YkxRWmtLY2FKclhFLXRKaEhEa1Iyb0k2ckhka0wxYnZLWkpoZ3JqbGE3cnk5elREN0pFb3Fjcmd6RGF0a0lVRW9sUkJyUXM2dUdMV2t3cHkyMk5GVFhob0M4WG9wak9JWEk1eEwxcXN5RzNYUlJWc1BoNVRyM1lYcWJ5?oc=5"
-  },
-  {
-   "id": "447219682081",
-   "type": "news",
-   "symbol": "CIFR",
-   "section": "trading",
-   "time": 1797532200000,
-   "timeLabel": "1:30 PM",
-   "source": "",
-   "text": "Cipher Digital Shares Climb 12% as ERCOT Grants Firm Grid Status to 1 GW Texas Data Center - BigGo Finance",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5Nk8yS3dqZ2ZwTExtYWpfc2FNVFR2WkVEbzByOHdZSXpQNjYxd3pPLWc4QldtWGpMeXVOb3dlSjNVQkVobk00TmZXRTBERjZqNk1qZ3Y3TFNWZWxJa3dBYnJiRXNtUUJ2amEzRHRaYmtiWXozQnc?oc=5"
-  },
-  {
-   "id": "1dddeac0c8d8",
-   "type": "news",
-   "symbol": "NBIS",
-   "section": "trading",
-   "time": 1797531900000,
-   "timeLabel": "1:25 PM",
-   "source": "",
-   "text": "Nebius Stock Rallies as AI Cloud Funding Fears Ease: What's Going On? - Benzinga",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSHFUQW54REExU0J5NncwYUJKRy1VUWliRmRxOTBvSHQ3b185cGRHaUM1VGVkUWxQZFMybkNUVS0tbDVJX2FTYUpidVlhaUZHU0NBZWhPbktYbkV1WDZkOS12T3ZUVmZrT19STTVGV1pNZFdzWXVIdDdnYnlaMWIzU1I3Q2Z1c0lnZklfWnVKMURhRWExbzVETnFjVi1XcDNVdmU1OUdFYUR3SmFIRUs3clJFUU1wOHpKOTBlTGhVc2dBVXllYnc?oc=5"
-  },
-  {
-   "id": "383e6cf27e89",
-   "type": "news",
-   "symbol": "IREN",
-   "section": "trading",
-   "time": 1797530940000,
-   "timeLabel": "1:09 PM",
-   "source": "",
-   "text": "Forget Oracle: IREN Has More to Lose If Microsoft Keeps Handing Back GPUs - TIKR.com",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeDhIU0JraTgtaFlXLTNRaXRkQWhjMnBMNHpEME1JOElNMFdSVnV3Vm1HUlcyYXhYM0g2b3hjVjViZmgtZzlBZ0k3NjJVVi11WC1fNEJBYmQ3RTlkQmo4QTg3ajhYaHQ1NHFFLXk0emdfUHZ0c2dVSEMtUFN0M1EweklwMV9lTDdOLWdPUmVHV3NnZnprcVJaME5tY0Vxd21FNFBZR3k0MGV0a0ZUZmd4QlBYZEtmdXowTW1ybFhkNDZ1OUN0MlFtQzNtNWR6cTFPektMbHhB?oc=5"
-  },
-  {
-   "id": "e68f7e2433a0",
-   "type": "news",
-   "symbol": "CIFR",
-   "section": "trading",
-   "time": 1797530220000,
-   "timeLabel": "12:57 PM",
-   "source": "",
-   "text": "Cipher Digital Stock Soars Thursday: What's Going On? - Benzinga",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOG5RNGl4MElGU2tXRUN2b0dmRlpNb29fU3FOOThLRGJBZE1XVWxtQk9FNDk3a2xuR3ZYR0Y3Vmo3WWFON1I4dmVrZUNwbHdhOXh3U2NlUV9JV1FNaUNNNEt2MmZwUUZhODZsc2c1akxiY2ZzR0VRWl8yb1d2MkgzbDVSN0U2NFl1VnRpM1VRemZPTXFORTFCczZiZDhkR1ljcHJ5c1QwRmk4N3BRTlh0Ng?oc=5"
-  },
-  {
-   "id": "bdf5ac3d9bcd",
-   "type": "news",
-   "symbol": "CIFR",
-   "section": "trading",
-   "time": 1797530220000,
-   "timeLabel": "12:57 PM",
-   "source": "",
-   "text": "Cipher CEO Calls Texas Data Center’s ERCOT Win ‘Extraordinarily Rare’ – CIFR Stock Surges - TradingView",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNlBvMDhSQjJfcnpNdzNVQ0VWZkxVcnNHWjJpS0JoWi1VekhZdmlXX3FzNTgxT1pidUgxTXdPUXpaUUFaRzZvQXFrVXM2cjl5dFl2OElZZFROc2NreXhldUFRYjU4R24xZl9tbUlMaFdNS3VCR1hQSEplaWdTVGFaQ0FUOE01czZQVFRvNXRnUnFrUDJnUFU4WmNEUW9EdDJfeldXZ0N3a0xtb0llQTgwYUpLV1l1VzZWeU9xUS14Z3NDVGxSd3pkMEpaY0lRZGNYRUV5and4cVRrc09iemM0?oc=5"
-  },
-  {
-   "id": "47e577864906",
-   "type": "news",
-   "symbol": "NBIS",
-   "section": "trading",
-   "time": 1797530040000,
-   "timeLabel": "12:54 PM",
-   "source": "",
-   "text": "Nebius Group Stocks Climb 10.2% as AI Cloud Rally Broadens",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-group-stocks-climb-10-175423155.html?.tsrc=rss"
-  },
-  {
-   "id": "43518ec4a7b1",
-   "type": "news",
-   "symbol": "NBIS",
-   "section": "trading",
-   "time": 1797529500000,
-   "timeLabel": "12:45 PM",
-   "source": "",
-   "text": "Are AI Infrastructure Names Rallying in Step: Nebius Group (NASDAQ:NBIS), WhiteFiber (NASDAQ:WYFI), SharonAI Holdings (NASDAQ:SHAZ), IREN (NASDAQ:IREN) or Gorilla Technology (NASDAQ:GRRR)? - Kalkine",
-   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQSC1OZEdBZURjOHZXMTlJTkVqb1F3bUFvX1g2WTNPdVJEZDNELV8zV1NoZmdEaU9TR3llQlF1ZE83VDhjejU3X2IzVkZTWmI5cmNMakgyTWx6cnFDd2didGZsZWhfR2MzMG16aU9RbjRTaTN0U0ZOTnBJSmZnWTFicFU2ZldWZ0duYThQRlU3ZHF2UUdNbnlPeWdPZ2xDdnhwY1NpeWVId3NFZTEtWS1VamlDYW5FWjRvN1Zic1FoVi1PamdLNFhBNHprUG40Uk9VcnA3Q2s1bEdlTDJqUUtacDhWYjAyc1pMQjd2cmF3TWtOWkFGdU9ZZ2VWNGtSM2xuTG5mek5TaGYyOGJGVEFLSzh1NXBmcXZlQ0JlVXRvMWI0d0UwSFRZd0tYTTJjQWlUcUZsRTJPRHJDanpZNGNVV053?oc=5"
-  },
-  {
-   "id": "79c7bf107d5a",
-   "type": "news",
-   "symbol": "CIFR",
-   "section": "trading",
-   "time": 1797529440000,
-   "timeLabel": "12:44 PM",
-   "source": "",
-   "text": "Why Is Cipher Digital (NASDAQ:CIFR) Up 18.86% With About USD 6.7 Billion of Debt Hanging Over It? - Kalkine",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQnc0akhlN0k0TlVxdm54NmlKQzVIQzZ6WGMxTWZZZGNoTTk3bDBodU5oNnlrenNEZVVmUVJWMXBmOG9qbW0tSzJXV1ZjM1RnXy1iYnlKYm9fREdTeXRadFhhLWs5SmZ3TXJRTVozUlFTOTJTTVJwWk1INkV1V0VyT3JJWVU4ZW5nVDdlZ2U5MHF2THIzWnBQREtNMjRBNHZqanhCeHVjTlAzWHZFTnMtbXRjU0VuaVdmVXA5RFNFcWIwR21hSHc3cQ?oc=5"
-  },
-  {
-   "id": "91d778247fb2",
-   "type": "news",
-   "symbol": "APLD",
-   "section": "trading",
-   "time": 1797529080000,
-   "timeLabel": "12:38 PM",
-   "source": "",
-   "text": "Applied Digital Stock Is Gaining Thursday: What's Going On? - Benzinga",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRmVXSGxRZ0pHem9RaDZQN0ItZm1heGwzam1lRDl3OUR6SmFOX3RPc3NNbEZRc2VZWEtsaHh3MFpwUUlBTS1Oa1dMLTJDRXZKZkxzcm1rWXJEOVpRNDRrMmk0bnp1ZmU5LV8xaFpfaWhsaUEzbXI4WGZ4dkZEc3Y2LXN1RmhFdEYwNkJydVAxa2FmNzAyTWg4cDE2MnJIdE5yTmZUTFh5bEx0WFJOV2xLNFp6alRwZXFa?oc=5"
-  },
-  {
-   "id": "574853a03977",
-   "type": "news",
-   "symbol": "APLD",
-   "section": "trading",
-   "time": 1797528300000,
-   "timeLabel": "12:25 PM",
-   "source": "",
-   "text": "Applied Digital (NASDAQ: APLD) Pays More In Interest Than It Earns In Rent - KeyBanc Still Sees 153% Upside - Foreign Policy Journal",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeU5kck5nSzlrY3dfMEI0ZjNabVVtQlpld0pYRmdKak85cEVkdXk3T0VaTFBDSVBxbGVFMmRibXZoYnpmZWNTaFVDVFpmQlpBSzNwVEMzWmU5YnlMaXJMaFBzUmY3d1pIb0xpNnU0TXRDVkRpZ094Z2U4THRWcmQ1NW1JQ0NBeGJndVd0MF8tRjVQLUNVQXdqVEQyZndpbXZDTy1PS3VqWm1UWnVnNnJNX0R4a0cyR0kxRkN3RWtSa1l0dUJHVFVKT0c2SW1MOEJ3am5CN3ZYaFdrYW5PQlNYNWZBOXk?oc=5"
-  },
-  {
-   "id": "60a496f4eb77",
-   "type": "news",
-   "symbol": "APLD",
-   "section": "trading",
-   "time": 1797527700000,
-   "timeLabel": "12:15 PM",
-   "source": "",
-   "text": "Why Is Applied Digital (APLD) Suing Its Former Revenue Chief? - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYnFKWW5teWVsLWhNUzlIeVlPdDg0cTVwM3JVZ2pfTVBEcFBnMHAyQUdsUmQ5VExBaDNJQ19STTdrZmh1X092VmVOOFhvNmlVT0toRXJnWDNfSEZtaVctbVNJY09UeGU3UHVkOVN3NnVtRnU5MmJ3bGRPSmpDalYzcWRjT21XZnlkSUQ0Yk1hS19mRjRnZFNNOGFYbw?oc=5"
-  },
-  {
-   "id": "f89292af326d",
-   "type": "news",
-   "symbol": "MLYS",
-   "section": "trading",
-   "time": 1797526140000,
-   "timeLabel": "11:49 AM",
-   "source": "",
-   "text": "Mineralys Therapeutics, Inc. (MLYS) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95RDZURktzeW0zNVhiRUI2bGZLQzltMTMtOGZ6Sk5wOTdOUHdHMTFBdURjMW1VUFFIT05oSjlzRl8yTWprbHlicFMzcUwyUjFGOWc?oc=5"
-  },
-  {
-   "id": "fab6d8057d07",
-   "type": "news",
-   "symbol": "WULF",
-   "section": "trading",
-   "time": 1797523860000,
-   "timeLabel": "11:11 AM",
-   "source": "",
-   "text": "TeraWulf prices $5.25 billion of secured notes at 10.25% for Anthropic’s Kentucky data center - Blockspace Media",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lbFVUdlZuUndIXzlKaDJrN2I3YndMMk5GU1IwcXJ1SzcxMmhtSUpReUZOTTJWVGgtR3N2WjZ2UV90azNDX1IxZjBDNGFQVzhIMlowSHh4WjBqaFd4MzkxTHFpQmNONzB6cGNwa0hCRDZiOTlpSmhJcg?oc=5"
-  },
-  {
-   "id": "2645a99b0bfc",
-   "type": "news",
-   "symbol": "AMD",
-   "section": "trading",
-   "time": 1797523740000,
-   "timeLabel": "11:09 AM",
-   "source": "",
-   "text": "AMD vs. Intel: One AI Stock Is a Top Pick, One Can’t Keep Up, Says Top Analyst - TipRanks",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORFZaWldIWVlSdlZvb09ZQWdibVJ0VzlHdzJrLTJTR2docW9MVno4N3FKbzJkaUdZNm52LTdESno3VE5FdXdJN1phdndKUWMySE00VE92QTZ4VmJ3RXNfcElVNkdWM1c5cUNNSUNYNGFFUFFWT2M1bUJPWVlBR2dPMmpZQzdOaTNFSEtRU0lMR0VrLVN4dXlFUFc4TlExdDR2QnMyX3dTdFhuMGx2NVQ0Rg?oc=5"
-  },
-  {
-   "id": "3a26b1990be0",
-   "type": "news",
-   "symbol": "WULF",
-   "section": "trading",
-   "time": 1797522840000,
-   "timeLabel": "10:54 AM",
-   "source": "",
-   "text": "Wells Fargo Cut Its TeraWulf Target to $15. It Still Sees 49% Upside, and the Reason Isn’t New Leases - TIKR.com",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVWpOcGppam5Xc3lFbjk0aUpWOWg3Mkd4OVpvd3NBbDJ3V2owLTVsWDBMdjhuRm5OVVQ4X0JEemJodTc4TTlPSk9KekdiaTM3SzYzNnRjWVlqLUFmRzRGbUdITWVXbHY1T2NQMlgzZTRFclJHdUdCRC1pdnNKNGU5cVB6b1M1VmJqXzRnX0lsbFMzaElyNFJLTEhNU0RQUFNkNlJOU2diNDZzbnJsWFE?oc=5"
-  },
-  {
-   "id": "061d44d127ef",
-   "type": "theme",
-   "symbol": null,
-   "section": "theme",
-   "theme": "AI chips",
-   "time": 1797521880000,
-   "timeLabel": "10:38 AM",
-   "text": "US chip stocks surge today as Nvidia, AMD and Micron rally. Why Bank of America warns of another 15% drop - The Economic Times",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOS25XMGgxRDFhdERLX0RmRlYzTnRvS1o0OVIyVVlaVGF3MDBWbGlWUWlTLUw2SWhPSll3bnc4WU1QMHdZSlRtaWtVSEg0ZllBaGxEeFhNUUVKYllXYTlEYlpZQWFUNUN0MWlXUkdhTTMtQW01RFg0dGdTeHBEZVBhZkZsRDRTTjdiQ3pBZXp4RmxhSGdnT3M4MVRWZmFWN0RuWXpDQ0ZOYUhqQXluOUE0MWpqN2Rid0lXQ3NXSjQwM1ZIVDE0d0VNQnFPQ2tHTkRwTldjSWNLcFdQOXctU2VQd0hfNUktMzNYRVpSd1BvZ3hnb3M5NXp5OUZUU3dDQWZJYXI5aTdqb2JOSDNLZy1CQmUzbFJiZ9IBmwJBVV95cUxOb3RPZG9qcklwSFQzQ0lCczUtVklMNUtCV1hSUlJlYzN5ZThmSVFBM1p3c0huU1ZKNEVIbWFSaGc5XzVFZHdueGc3LVJpenVMVS13dU1UZkVnVkN3UFZoXzlqRHVyWFBzN1RDMUNLQmU0LXVLdjRwaFZGTXRGV1pNbmljaXBTN09Kekg4aXVQOHFIdmJZd2ZINlpKT1NNMVVYbFJ1Y2NZYjAtaGdhZE9GWkY1N1VJQk9Hb0pzMGt4ajVJVmZXVl9FWldGQW80Q1hvU1pXYUhSUDNpMjVEVzVET2dNNHhDc1hHOTQ3b2xfYmhUMU5HaVRNMGRFVE1pWGRsdzhxeXBXNXhfZHhuYlVicXBWc1FLano5Um1N?oc=5"
-  },
-  {
-   "id": "54a52d8b93dd",
-   "type": "theme",
-   "symbol": null,
-   "section": "theme",
-   "theme": "AI chips",
-   "time": 1797521820000,
-   "timeLabel": "10:37 AM",
-   "text": "NVIDIA Sells Chips on Credit and Makes Direct Loans - 조선일보",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYTdRY1BEMXI1dTN4UUd5S2RjSGlOWWtmUW1mWGd0Ny1pVkdiU3lkV1hZX1U4UkU2NEdnWDRQUlhGTHEzTUlIbHNKTjF0aGp4dEdiTmFUM0pBR1RuWGNUQ0xiTkNGN1lzcEU3Ukdfcm1maFYwZlJ4bTAtRXh3Y1FhYWo2aWh6b1FO?oc=5"
-  },
-  {
-   "id": "5a61a0762298",
-   "type": "news",
-   "symbol": "NBIS",
-   "section": "trading",
-   "time": 1797521700000,
-   "timeLabel": "10:35 AM",
-   "source": "",
-   "text": "CoreWeave Soars 9%, Nebius Up 10% on Anthropic’s $17 Billion Nvidia Chip Hunt",
-   "url": "https://www.tikr.com/blog/coreweave-soars-9-nebius-up-10-on-anthropics-17-billion-nvidia-chip-hunt?ref=yahoofinance&tlnk=yf-261217-wcpqphq2&.tsrc=rss"
-  },
-  {
-   "id": "6b6b1ae23953",
-   "type": "news",
-   "symbol": "IREN",
-   "section": "trading",
-   "time": 1797521580000,
-   "timeLabel": "10:33 AM",
-   "source": "",
-   "text": "IREN, Wolfspeed, Ondas And Other Big Stocks Moving Higher On Thursday - Benzinga",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQm03OGthZTUwVk5JZUczNjRnSTRZaDZpd293SExZRjJqcjJlWHNaeFo1VGJ5R1VEcEJQdEZ2NHFFX3BfdFFVamQ4V3hUeFVReHR6QktoSU5EVlN6NFBtdzJkR0laRTk5ZFcxNDBuc24tLVNybHdwV3liNHJWcmk4dUk4ZmhILXBGT1VZak5fdE5NdnJXbGZVb3N4T0lXSW91OVlFOGpRdlZjZHVIX09PT215SmpOSGRzczRSMUd5WEJ4Z3lwb2NV?oc=5"
-  },
-  {
-   "id": "3d02a46ba6c2",
-   "type": "news",
-   "symbol": "AMD",
-   "section": "trading",
-   "time": 1797520740000,
-   "timeLabel": "10:19 AM",
-   "source": "",
-   "text": "AMD Is the Quiet Winner as Oracle Says Its AI Build Is “Fully Funded” - Yahoo Finance",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUmNiS3k1SUhlZDdCeWJlU19ZRXVJUnRRS2NGczQyZm90NXBQLVpRQjR6WTh2NUU1OHlZYl8tUndNYWhxUlZDU0diblBIMmY5NGRIRmZLb2FSN2l2RTZhdXBwWkpsMVR5OU0tbXJ1UFdEbjZsOWxpVjBrN0xQbXEzTFRwMGFKemxObm1wRVkyNlpUWV83eXdv?oc=5"
-  },
-  {
-   "id": "28562247d15f",
-   "type": "news",
-   "symbol": "AMD",
-   "section": "trading",
-   "time": 1797520740000,
-   "timeLabel": "10:19 AM",
-   "source": "",
-   "text": "AMD Stock Extends Rally On U.S.-China Chip Buzz - Schaeffer's Investment Research",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQV1VhNjM4aHR3ZWJYai1Mdk1vOEtPcC1tQlFYWlpOQ0FpV0RBeFBiSE5VcF9sZ0FCZGx1ejltVF9zRklSMkNGNmhFQ3VYS3pTbC1PWEJWSC05c1JXUDRWdHItYnhmeDJZVE52M19oUjFpQy1Day1MMmozTWxrSlZiWFBPa2FKQXFPZm02OE15eDM0Ny1aLTA2WlJIMEZBRnp0bTFfc2JuY1ppZw?oc=5"
-  },
-  {
-   "id": "b3f3b0f8ea09",
-   "type": "news",
-   "symbol": "IREN",
-   "section": "trading",
-   "time": 1797516720000,
-   "timeLabel": "9:12 AM",
-   "source": "",
-   "text": "IREN Stock Surges Premarket – Neocloud Firm’s First Nvidia B300-Powered Managed AI Cloud Deployment Goes Live - TradingView",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSE5odndrNUtTcUZrd3l2LVV1RVV5TUVsMFZZLTJnVnZoeG5DNEE4LUNDZ1JKNmk3N0V4Y1hCcXY1WDQ2dXZ2TGtzdDNqQmpqc1dSb0ZBNVFBem14TkdvUVRoRGRYdnU3TzUwYmk4M2tzZjBBUFNwVDFacWJPdjNGYnBqSTBSMFBMYVdMa1ZVOXpWbUhXc0tWNzRQWjZoMV94bWVpUVc4Tl9CLURIc0R1dk94QzJJaFZiaE1zc2hBdUU5TFBweXhveS1fb2tJeGhOaEl2a25RczlkNXVSU0hXUEZLdzJpb2JpY0xSLWRJMFpvNWhJWUFZa1ZadUM?oc=5"
-  },
-  {
-   "id": "8a72c46e4f56",
-   "type": "news",
-   "symbol": "AMD",
-   "section": "trading",
-   "time": 1797516120000,
-   "timeLabel": "9:02 AM",
-   "source": "",
-   "text": "AMD Stock Is Gaining Thursday: What's Going On? - TradingView",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeXBMSzhWQ2RaaC1vbkxHTFlydU5yS3ZLclh0WlFkMndZWko3VlJyemZKRGRkYkU5dlQ5eTgtQWFLd0liUmVBczByNkRJeUJELXVZZFdXdUtMSDRXQ2lqa202a2dHTS14Vk1ZRWppMGhzSUZvQnNkWnlxRDJuVl80U0lBeXV5UDZJM1Q4OW96R2lXYmtiUVdBT0tfclA2ellOdXg2WTFuZw?oc=5"
-  },
-  {
-   "id": "e94582de8d4a",
-   "type": "theme",
-   "symbol": null,
-   "section": "theme",
-   "theme": "AI chips",
-   "time": 1797501240000,
-   "timeLabel": "4:54 AM",
-   "text": "AI demand remains strong, but financing risks are rising: Beansprout AI Tracker December 2026 - Beansprout - Singapore’s Leading Financial Insights Platform - Growbeansprout.com",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NSnJUWFd0REtrUzBra0g2Q2d1VDBISGJrbVR2dVozbS1Sc2lUNUZkeWtPWFFFRElyUXJTSlJoN29xczlCWHVqMy03Rl9fd2M1aUtEM0FReVNPYXdHZHFrY25XLWlRVGdk?oc=5"
-  },
-  {
-   "id": "545183168181",
-   "type": "news",
-   "symbol": "NUAI",
-   "section": "trading",
-   "time": 1797494700000,
-   "timeLabel": "3:05 AM",
-   "source": "",
-   "text": "NUAI Dec 2026 3.500 call (NUAI261224C00003500) interactive stock chart - Yahoo Finance UK",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE94LVNVRWJIWlJ1ZFgxMzdsbHh3RWtoU0JGX3JvRThQLUpMMTJFTEhPSUZwd0lNSWNfNlctc2FoV0oyQVRpZGVCbDdrNGlzTW90TUVfTlhfMTFaMnRpWjQzSXZHbkRHR3EtWlpYTWJB?oc=5"
   }
  ],
  "timeline": [
-  {
-   "t": 1784644429974,
-   "label": "Jul 21 2026 10:33 AM ET",
-   "cnn": 40,
-   "crypto": 25,
-   "stBull": null,
-   "regime": 57.1,
-   "composite": 40.7
-  },
   {
    "t": 1784649966620,
    "label": "Jul 21 2026 12:06 PM ET",
@@ -5146,6 +5093,15 @@
    "stBull": null,
    "regime": 66.7,
    "composite": 42.2
+  },
+  {
+   "t": 1798064121669,
+   "label": "Dec 23 2026 5:15 PM ET",
+   "cnn": 49,
+   "crypto": 10,
+   "stBull": null,
+   "regime": 66.7,
+   "composite": 41.9
   }
  ],
  "degraded": []
