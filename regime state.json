@@ -15,13 +15,13 @@
     "curve": {
       "state": "normal",
       "vote": "on",
-      "detail": "10y-2y 0.17pp (2y 4.86, 10y 5.03)",
-      "asOfMs": 1797984000000,
+      "detail": "10y-2y 0.19pp (2y 4.85, 10y 5.04)",
+      "asOfMs": 1798070400000,
       "status": "ok",
       "raw": {
-        "spread": 0.17,
-        "y2": 4.86,
-        "y10": 5.03
+        "spread": 0.19,
+        "y2": 4.85,
+        "y10": 5.04
       }
     },
     "dollar": {
@@ -39,13 +39,13 @@
     "vol": {
       "state": "contango",
       "vote": "on",
-      "detail": "VIX 14.96 vs VIX3M 18.75",
+      "detail": "VIX 14.82 vs VIX3M 18.71",
       "asOfMs": 1798122600000,
       "status": "ok",
       "raw": {
-        "vix": 14.96,
-        "vix3m": 18.75,
-        "diff": -3.79
+        "vix": 14.82,
+        "vix3m": 18.71,
+        "diff": -3.89
       }
     },
     "credit": {
@@ -63,32 +63,32 @@
     "rotation": {
       "state": "cyclicals leading",
       "vote": "on",
-      "detail": "defensives 5d 2% vs others 3.3%",
+      "detail": "defensives 5d 2.1% vs others 3.3%",
       "asOfMs": 1798122600000,
       "status": "ok",
       "raw": {
-        "defMedPct": 2,
+        "defMedPct": 2.1,
         "othMedPct": 3.3,
-        "diffPct": -1.3
+        "diffPct": -1.2
       }
     },
     "breadth": {
       "state": "below 20d avg",
       "vote": "off",
-      "detail": "RSP/SPY 0.2946 vs 20d avg 0.2983",
+      "detail": "RSP/SPY 0.2943 vs 20d avg 0.2983",
       "asOfMs": 1798122600000,
       "status": "ok",
       "raw": {
-        "ratio": 0.2946,
+        "ratio": 0.2943,
         "avg": 0.2983,
-        "gap": -0.0037
+        "gap": -0.004
       }
     },
     "sentiment": {
       "state": "neutral",
       "vote": "abstain",
       "detail": "Fear&Greed 54 (neutral)",
-      "asOfMs": 1798133379000,
+      "asOfMs": 1798149294000,
       "status": "ok",
       "raw": {
         "score": 54,
@@ -1130,5 +1130,5 @@
   ],
   "lastDigestMs": 1781235171800,
   "primed": true,
-  "updatedMs": 1798133573794
+  "updatedMs": 1798150346660
 }
