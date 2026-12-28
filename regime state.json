@@ -16,7 +16,7 @@
       "state": "normal",
       "vote": "on",
       "detail": "10y-2y 0.19pp (2y 4.85, 10y 5.04)",
-      "asOfMs": 1798070400000,
+      "asOfMs": 1798416000000,
       "status": "ok",
       "raw": {
         "spread": 0.19,
@@ -27,71 +27,71 @@
     "dollar": {
       "state": "above 20d avg",
       "vote": "off",
-      "detail": "DXY 106.06 vs 20d avg 105.42",
-      "asOfMs": 1798122600000,
+      "detail": "DXY 106.44 vs 20d avg 105.54",
+      "asOfMs": 1798434000000,
       "status": "ok",
       "raw": {
-        "last": 106.06,
-        "avg": 105.42,
-        "gap": 0.64
+        "last": 106.44,
+        "avg": 105.54,
+        "gap": 0.9
       }
     },
     "vol": {
       "state": "contango",
       "vote": "on",
-      "detail": "VIX 14.82 vs VIX3M 18.71",
-      "asOfMs": 1798122600000,
+      "detail": "VIX 15.47 vs VIX3M 18.29",
+      "asOfMs": 1798468200000,
       "status": "ok",
       "raw": {
-        "vix": 14.82,
-        "vix3m": 18.71,
-        "diff": -3.89
+        "vix": 15.47,
+        "vix3m": 18.29,
+        "diff": -2.82
       }
     },
     "credit": {
       "state": "below 20-obs avg",
       "vote": "on",
-      "detail": "HY spread 3.55pp vs 20-obs avg 3.66pp (as of 2026-12-23)",
-      "asOfMs": 1797984000000,
+      "detail": "HY spread 3.53pp vs 20-obs avg 3.65pp (as of 2026-12-24)",
+      "asOfMs": 1798070400000,
       "status": "ok",
       "raw": {
-        "spread": 3.55,
-        "avg": 3.66,
+        "spread": 3.53,
+        "avg": 3.65,
         "newHigh": false
       }
     },
     "rotation": {
       "state": "cyclicals leading",
       "vote": "on",
-      "detail": "defensives 5d 2.1% vs others 3.3%",
-      "asOfMs": 1798122600000,
+      "detail": "defensives 5d 1.5% vs others 2%",
+      "asOfMs": 1798468200000,
       "status": "ok",
       "raw": {
-        "defMedPct": 2.1,
-        "othMedPct": 3.3,
-        "diffPct": -1.2
+        "defMedPct": 1.5,
+        "othMedPct": 2,
+        "diffPct": -0.4
       }
     },
     "breadth": {
       "state": "below 20d avg",
       "vote": "off",
-      "detail": "RSP/SPY 0.2943 vs 20d avg 0.2983",
-      "asOfMs": 1798122600000,
+      "detail": "RSP/SPY 0.2948 vs 20d avg 0.298",
+      "asOfMs": 1798468200000,
       "status": "ok",
       "raw": {
-        "ratio": 0.2943,
-        "avg": 0.2983,
-        "gap": -0.004
+        "ratio": 0.2948,
+        "avg": 0.298,
+        "gap": -0.0033
       }
     },
     "sentiment": {
       "state": "neutral",
       "vote": "abstain",
-      "detail": "Fear&Greed 54 (neutral)",
-      "asOfMs": 1798156795000,
+      "detail": "Fear&Greed 52 (neutral)",
+      "asOfMs": 1798492063000,
       "status": "ok",
       "raw": {
-        "score": 54,
+        "score": 52,
         "rating": "neutral"
       }
     }
@@ -99,25 +99,25 @@
   "context": {
     "overnight": [
       {
-        "name": "Nikkei",
-        "pct": 0.7,
-        "asOfMs": 1798070400000
-      },
-      {
         "name": "Hang Seng",
         "pct": 0.5,
         "asOfMs": 1798075800000
       },
       {
         "name": "DAX",
-        "pct": 1.4,
-        "asOfMs": 1798012800000
+        "pct": 0.6,
+        "asOfMs": 1798444800000
+      },
+      {
+        "name": "Nikkei",
+        "pct": -0.6,
+        "asOfMs": 1798156800000
       }
     ],
     "rates": {
-      "impliedRate": 4.07,
-      "changeBp": -0.3,
-      "asOfMs": 1798122600000
+      "impliedRate": 4.35,
+      "changeBp": -28,
+      "asOfMs": 1798434000000
     }
   },
   "stress": {
@@ -1130,5 +1130,5 @@
   ],
   "lastDigestMs": 1781235171800,
   "primed": true,
-  "updatedMs": 1798236475650
+  "updatedMs": 1798492915615
 }
