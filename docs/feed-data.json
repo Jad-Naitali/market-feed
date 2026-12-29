@@ -1,55 +1,55 @@
 {
- "generatedAt": "Dec 28, 2026, 10:53 PM ET",
- "generatedAtMs": 1798516415373,
- "marketOpen": false,
+ "generatedAt": "Dec 29, 2026, 1:30 PM ET",
+ "generatedAtMs": 1798569025007,
+ "marketOpen": true,
  "snapshot": {
-  "asOfET": "2026-12-28 16:00 ET",
-  "pricesAsOf": "Dec 28, 2026, 4:21 PM ET",
+  "asOfET": "2026-12-29 13:00 ET",
+  "pricesAsOf": "Dec 29, 2026, 1:30 PM ET",
   "marketState": {
    "futures": [
     {
      "name": "S&P 500 (ES)",
-     "value": 7483,
-     "change": -0.2,
+     "value": 7450.5,
+     "change": -0.4,
      "invert": false
     },
     {
      "name": "Nasdaq 100 (NQ)",
-     "value": 28200.75,
-     "change": -0.3,
+     "value": 28056.75,
+     "change": -0.5,
      "invert": false
     },
     {
      "name": "VIX",
-     "value": 15.47,
-     "change": 4.4,
+     "value": 15.8,
+     "change": 2.4,
      "invert": true
     }
    ],
    "benchmarks": [
     {
      "ticker": "SPY",
-     "pct": 0.6
+     "pct": -0.6
     },
     {
      "ticker": "QQQ",
-     "pct": 0.2
+     "pct": -0.8
     }
    ],
    "putCall": null
   },
   "gauges": {
    "cnn": {
-    "score": 52,
+    "score": 50,
     "rating": "neutral",
-    "prevClose": 54,
-    "prevWeek": 43,
+    "prevClose": 52,
+    "prevWeek": 49,
     "prevMonth": 29
    },
    "crypto": {
-    "value": 13,
+    "value": 12,
     "rating": "Extreme Fear",
-    "yesterday": 16
+    "yesterday": 13
    }
   },
   "themeHeadlines": [
@@ -63,46 +63,35 @@
    },
    {
     "theme": "AI chips",
-    "items": [
-     {
-      "title": "Nvidia AI chips set to account for up to 9% of all total EUV capacity by Q2 2027, with more than half dedicated to memory production, report claims — HBM production comes into focus as AI demand continues to swell - Tom's Hardware",
-      "link": "https://news.google.com/rss/articles/CBMiigNBVV95cUxQZzQ4UkRGdUg1TmI5MzB0cTcwT3VNZ2VENGxBcXI4cm5SaEdySGVXVWIzU3Zzamxmb1RrQWxnbjc1TGV5Yk8tWlJhRDdwZjlsRVhwVDJMYlY4LXhERm5nMEtCWXFjNG03ck5nV3YyYjJ1cXJiRHRzNzJIV01rYXgzQzFwMktyVUNyOVEwcnkwV19iNW5fa2Y5NFFxQkE5UDA5Y3JDX2NsU0FjZmUwelJUaUxGNTBXLUxXSlR0S2JNbjFCZ2lkOEZSdXFFRzdwMnJuT1dmaTVQRFNoSk1kRm1UZVlZR29PM2FoWnMtakJnalU2THdTM2JsSlkwQnZDaDRtdFh0QVpBSlZ5bURpRjFDNzBYQnE0ckxRcmp4TlJLWFFzYWlmSU5hRXFNYjQtbXVBU0RDWm9HZzB2OTlxYUNXSGd4WE01WmpKdldYR2JOUTZjNHkyQ05XUEVYRFRRMksxWEpJcTI5S1JkY1ZEZUdQRVpoSUVaOVZmLThMREc0bnA5eWZBZU03Qm1n?oc=5",
-      "time": null
-     }
-    ]
+    "items": []
    }
   ]
  },
  "mood": {
-  "composite": 43.9,
+  "composite": 37.3,
   "components": [
    {
     "name": "CNN Fear & Greed",
-    "value": 52
+    "value": 50
    },
    {
     "name": "Crypto Fear & Greed",
-    "value": 13
+    "value": 12
    },
    {
     "name": "Regime (% voters risk-on)",
-    "value": 66.7
+    "value": 50
    }
   ],
   "rating": "Fear"
  },
  "regime": {
-  "label": "risk-on",
-  "tally": "4-2",
-  "on": 4,
-  "off": 2,
-  "drivers": [
-   "curve positive",
-   "VIX in contango",
-   "credit spreads tight",
-   "cyclicals leading"
-  ],
-  "score": 66.7,
+  "label": "Mixed",
+  "tally": "3-3",
+  "on": 3,
+  "off": 3,
+  "drivers": [],
+  "score": 50,
   "components": [
    {
     "name": "curve",
@@ -114,37 +103,37 @@
     "name": "dollar",
     "vote": "off",
     "state": "above 20d avg",
-    "detail": "DXY 106.44 vs 20d avg 105.54"
+    "detail": "DXY 106.76 vs 20d avg 105.66"
    },
    {
     "name": "vol",
     "vote": "on",
     "state": "contango",
-    "detail": "VIX 15.47 vs VIX3M 18.29"
+    "detail": "VIX 15.8 vs VIX3M 18.53"
    },
    {
     "name": "credit",
     "vote": "on",
     "state": "below 20-obs avg",
-    "detail": "HY spread 3.53pp vs 20-obs avg 3.65pp (as of 2026-12-24)"
+    "detail": "HY spread 3.52pp vs 20-obs avg 3.64pp (as of 2026-12-28)"
    },
    {
     "name": "rotation",
-    "vote": "on",
-    "state": "cyclicals leading",
-    "detail": "defensives 5d 1.5% vs others 2%"
+    "vote": "off",
+    "state": "defensives leading",
+    "detail": "defensives 5d 1.9% vs others 1.4%"
    },
    {
     "name": "breadth",
     "vote": "off",
     "state": "below 20d avg",
-    "detail": "RSP/SPY 0.2948 vs 20d avg 0.298"
+    "detail": "RSP/SPY 0.2951 vs 20d avg 0.2979"
    },
    {
     "name": "sentiment",
     "vote": "abstain",
     "state": "neutral",
-    "detail": "Fear&Greed 52 (neutral)"
+    "detail": "Fear&Greed 50 (neutral)"
    }
   ]
  },
@@ -153,13 +142,13 @@
    "ticker": "BTC",
    "section": "crypto",
    "class": "crypto",
-   "pct": -0.9,
-   "last": 48802.5,
+   "pct": -2.3,
+   "last": 47819,
    "newsCount": 10,
    "latestNews": {
-    "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley - The Guardian",
-    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRzlkTndaT2RoLUhJNWk5cUZhTGVRR2FhNnVGREpiYWo3eUlSMTFXc2NUVklIeXNKVVMzMkJpQVNPTk0tOFl0NkpaTDUwdEE0MHB2RjUxdGN2c3BpcllCTDBRb1hWWE9DekFMUkxmNGhVUU1jQjdjcnVzaHo3RTZ3U2FaUnNuZFVIQi1VVDEtR1F6TjRVVEl2aG5ZSmxaNFBRZUFuWHpyMHI1TzdxZHpGX2JlWElxamV2LUlFa1ZR?oc=5",
-    "time": "11:48 AM"
+    "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared - CNBC",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TNE9FTWRUMUJIcDB5dkxaTWFkTVg2WEhXTmVUOC1FSUdoRlJOUGNmYUlwSXEzRGk1dWtzbGJzVGN4MGx4bHpGbHlCUHhnV1hWUzlmUEtyVXZmVUxyLTZKcmIwbjMtYU9MSlBkNHQ1YThmcEl40gF6QVVfeXFMUEtWRXRTNjBGRGZHNEdKSS1qN3FZUzdiNjVxMFBEMkhfU3dSZ3htY1U5T2ZOVnJ6VHdKOVZaX01oSlRhRUpDY0dacmVnQ0FtWnBnd1c2aXFjbDZzQ1FZNmxHekc1WjU1OVROd2dyU095VFN5UHZYMkZQN3c?oc=5",
+    "time": "7:21 PM"
    },
    "latestPost": null,
    "latestFiling": null,
@@ -169,20 +158,20 @@
    "ticker": "CIFR",
    "section": "trading",
    "class": "equity",
-   "pct": 5.5,
-   "last": 7.3,
-   "newsCount": 4,
+   "pct": 0.4,
+   "last": 6.9,
+   "newsCount": 9,
    "latestNews": {
-    "title": "Cipher Digital’s Debt Is The Risk Behind Its Leases - Trefis",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRTk4Wlp5VXZzX3BtWTNCdk80R1poMkZkbGFnb0N4dy1PazBGbzdNSm5zZ3BtaXNNdy1jdWs1eVRFc1lJcExRY1JYeEVqMHJWQkRsVEsyZUJKQUdjMGtlZDBEWHlnV00ydXFOVDUwODVoUTd1cXQwenJ3UjdFN3ZuQ194SGdwQnVxM0o4NkxnY0l6U0o5TlJtQUpmXzM1eGxING41MlVDWnF0UnN3Zm1MeTRn?oc=5",
-    "time": "5:23 AM"
+    "title": "What Next For Cipher Digital Stock After The Jump? - Trefis",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaFlEdHYxOHlHZmUzUDg3czBJc1JSZVQwNVZDbzE3S2VWVE5kSTdMRXVCeGNBV1ZxV09BbE9zRllsbmJqdFpzUWRHR2NMcUhDMHVqMkNsUjJlMDBlSnZKeUhIWDY3VlB1V0E0Q0hfelFtZ3AycGhwUkVwQnVELXd1WUFKcHVuYTNsN3EySERIcVNtZjRwaFlLT0tXdm1XN1hueUZoRUZoZlJjTTEzUi04?oc=5",
+    "time": "7:18 AM"
    },
    "latestPost": null,
    "latestFiling": {
     "type": "insider",
     "label": "Insider transaction",
-    "url": "https://www.sec.gov/Archives/edgar/data/1819989/000188761626000028/xslF345X06/wk-form4_1798070880.xml",
-    "time": "7:08 PM"
+    "url": "https://www.sec.gov/Archives/edgar/data/1819989/000129958126000009/xslF345X06/wk-form4_1798498955.xml",
+    "time": "6:02 PM"
    },
    "stocktwits": null
   },
@@ -190,13 +179,13 @@
    "ticker": "IREN",
    "section": "trading",
    "class": "equity",
-   "pct": 10.4,
+   "pct": 2.2,
    "last": 14,
-   "newsCount": 17,
+   "newsCount": 18,
    "latestNews": {
-    "title": "Wondering Why IREN Fell 68%? Here's What Investors Missed - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT2FScnlieUZtR2ViYW5ieHM5YWR6LW52NWpkRHloY3FGa3NHNEdIbHdxZTVoM2Z5OEhrd2JTN296U1ZXU0piSHJyVTFMMXp1SFFGVnlpTTcxREMxa29SUVVsUFI0SURNdzRhM2N0ME56VHo3WjZIQ1FRZ3lhY2ptdTlOSHFmMUlEWmNmWDBoOVdYaHdXbEE?oc=5",
-    "time": "7:05 AM"
+    "title": "Why Is IREN (IREN) Building A 1.2 GW AI Campus In Texas? - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVEY1MjFWNWRHVkh2LVZ1dlUyY05LcEFobmVtd3F6c1RWMjVhOXl4LUxnUTZYSUZlX1B1a2w0S01mMVZNODl2REU1RHJrQU9JLThvcUNfdVRZWEpiMHRpZkxTRm5ZUkZia0NESS11ZGdmWFZmb1g4aE5hd09wZHpGMG9KTW5LbXUzVzBWN3BPaVBOdw?oc=5",
+    "time": "12:07 PM"
    },
    "latestPost": null,
    "latestFiling": {
@@ -211,13 +200,13 @@
    "ticker": "NBIS",
    "section": "trading",
    "class": "equity",
-   "pct": -1.5,
-   "last": 93.9,
-   "newsCount": 10,
+   "pct": -3.8,
+   "last": 91.5,
+   "newsCount": 12,
    "latestNews": {
-    "title": "Why Is Nebius Group Stock Falling Monday? - Benzinga",
-    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNHNXdlpEN1JXMFRjSFF0bURpS2xTQnV6ZE1HMnI0YWRfTnpGTjFzcTVSeG9uMTVFRlA4dHUyUUdsMk5GQndNaXJkM0w3UFFhZUlRMTZ3MjJPNzdFcVlsVzR6QlBMaUIta2wzakNiYjl5ZF9RMnVNQl9helBPdC0zbXNVOVJJenQxWU85Tm5xZlZpM2FRMTVRel9kQ0hWQUxQMU9BVTZR?oc=5",
-    "time": "5:50 AM"
+    "title": "What's Going on With Nebius Stock Tuesday? - Benzinga",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMnZSWFFrZ2NqaWdmdmtISTNuSU5fbFlkM1JkekNvSmtqT3pjRlVRQmQ5SXFZakJHNWNBS01GQ19BSVpnVUNheUVGZFkzZmc5ZUY3TWFDVG9BM3ZQUUVsU1g5aTlBV0U3djZmS2VoQThILVlSdEphMmdid1pqUTFMazVGUjZfTEsweHpnaTRwNjVBRnZmSnRGRHdwbkM4c0hZQnN3RUdR?oc=5",
+    "time": "1:17 PM"
    },
    "latestPost": null,
    "latestFiling": {
@@ -232,13 +221,13 @@
    "ticker": "AMD",
    "section": "trading",
    "class": "equity",
-   "pct": -0.7,
-   "last": 484.1,
+   "pct": -0.8,
+   "last": 477.4,
    "newsCount": 18,
    "latestNews": {
-    "title": "Trump Says China Chip Bill Is ‘Bad And Dangerous’ But Will Let It Pass – NVDA, AMD, INTC Stocks Slip, While USAR, UUUU, MP Shares Gain - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWjNEcGJGRGtIQ1dpWkxLQ2NaTnl6eEJBNFdHd1VBdXp6cEx0cjBJejZDdnRGNDM3UVhFZ0RFbWpHUERTYXJtTm0xYVcza3hCZ3NpU0NGd2lWNlhocDBhRkozQWNSYXhqb2tBdTJ3ZmU2bFJYYlhfc3I4NTNmX053NGg0LVNMRFl6OXdWS0h4UVk0TG9NTFE?oc=5",
-    "time": "8:52 PM"
+    "title": "AMD Stock Doubled Because Its Profits Did - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRkhIZkxmaTkwaVRLUEZtSWhNRWtEVzRwRTdOdnU5MWl1T1RpdmowVlN4U2ZkVDBXLUFlVmlGblh3d095NmNaNFVPeUFLb0tXUDVYNjFUOUxzQnlPMC10QWF1ZVQxV1dnZjhjYm1hR2kxems2QUloQ01TX1NaQjRlaG44eHlRRjlWeVFmZmNuUmdxVGdvaHVOQzJOaExGNE0?oc=5",
+    "time": "11:20 AM"
    },
    "latestPost": null,
    "latestFiling": null,
@@ -248,13 +237,13 @@
    "ticker": "APLD",
    "section": "trading",
    "class": "equity",
-   "pct": 2.8,
-   "last": 11.9,
-   "newsCount": 12,
+   "pct": 0,
+   "last": 11.8,
+   "newsCount": 8,
    "latestNews": {
-    "title": "Applied Digital Stock Drops Amid Broader Risk Off Tone - TradingView",
-    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOF9VYnFzcGFoSXhxYV8zZ1pwVkgtRnNVaWNnWE9KbTlNM1hFRGxob04yUzI4UzFBY19PeE1uN3pSa1ZMd0tpTTg1bnFkZDZjWHc1MkVzVWFLcE4wR1UxeERyZ1NtTjZDZm9oeVhwSnpjQnlwcGlnckQzbmFMRVBqdW9RY3pjU3lRaGd5OFhPU2YwWlhqOG5iN09rZ1RHTTMzR1ZBUlNOVndUSHZIR3YtM2xsVQ?oc=5",
-    "time": "1:12 PM"
+    "title": "Applied Digital (APLD) Just Gave Investors Something To Think About - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYlUtUzJpaFNuakd0Q1BvN0ZleG0weFBOUDI1dDRSVmhVU1M0Z3EwQlFCaWZHOGEzRmhkTFEyeTRJSnR5ZEwxTGRDQWtKUjJBeUpGTkxLWURVMHZ6QXZzU2NDc2E0M0VZZjlVSENuUXJ6Y0Q0ZVFiNWIwSmRvZTJrYVExeUxPUHhuUmF4YmhHZldpRmMwT21jT3RUSQ?oc=5",
+    "time": "10:09 AM"
    },
    "latestPost": null,
    "latestFiling": {
@@ -269,20 +258,20 @@
    "ticker": "WULF",
    "section": "trading",
    "class": "equity",
-   "pct": 3.2,
-   "last": 10.8,
-   "newsCount": 2,
+   "pct": 0.1,
+   "last": 10.7,
+   "newsCount": 7,
    "latestNews": {
-    "title": "WULF Stock Rebounds From Lowest Close In Over A Year, B. Riley Says Selloff ‘In No Way’ Justified - Stocktwits",
-    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNLXc3VVBUSlNBX3cwT2JSYmRselFKcVhDeFQ3WU55Nlh3RTJfaFhrLUl4X1Jacm5GVERIOWxLVTRjblhBX3lOMGx5RVVtY3kxUzhjZGdRdEZJNDN3YlpMWk13UGY2QXdHYzB0endpTE1fbUE3NVd5LWpKemdFbThzYWF5OE5iaGR1YnJrRzkxXzVRM0pQMDNIYVh5N2NGRndRTDV5aXc4QnliMkhlZUJDY3h3Rk1pdXcwdUxMS1hsNTVEZTJ5RmppWUxwbU5JeGhCcGc4UzhSSWhEWHpaY0dkQVJDQjhBX0dqLU1iYlZHQ3pWQQ?oc=5",
-    "time": "7:00 PM"
+    "title": "TeraWulf Is Worth $5.4 Billion and Just Borrowed $5.25 Billion to Build for Anthropic - 24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMFpwck1IYXcyTXZZUkEwb3NCMUdfZnRjZzZ0d0tFSlpvOTBJbkFzaS1qdDFTaFdpY2Q0R3UyUGxaVFhnd1lPUGJtMUtxU1hPMllRZ0llcG9pb0NwaXVXN19QNlYwWGpiMDQ0N3pXWkU3RmJIQmpJTEhFTkMxQ2Z4ajdrbG14LTJJeU9KNWFnaEZjNzJ6WTJjU1lRLUx5eDJoQm5vdU5zTUJJeUV0NzVWbFZQMlNpWEFOU0lSTTRUNnZqaVhIMGc?oc=5",
+    "time": "8:03 AM"
    },
    "latestPost": null,
    "latestFiling": {
-    "type": "insider",
-    "label": "Insider transaction",
-    "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026080983/xslF345X06/wk-form4_1797979747.xml",
-    "time": "5:49 PM"
+    "type": "financing/dilution",
+    "label": "Material agreement + New debt / obligation",
+    "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026081321/wulf-20261228.htm",
+    "time": "4:49 PM"
    },
    "stocktwits": null
   },
@@ -290,7 +279,7 @@
    "ticker": "IBRX",
    "section": "trading",
    "class": "equity",
-   "pct": -1.6,
+   "pct": -1.8,
    "last": 3.8,
    "newsCount": 0,
    "latestNews": null,
@@ -302,13 +291,13 @@
    "ticker": "NUAI",
    "section": "trading",
    "class": "equity",
-   "pct": -6.5,
-   "last": 5.4,
-   "newsCount": 5,
+   "pct": -7.4,
+   "last": 5.2,
+   "newsCount": 3,
    "latestNews": {
-    "title": "New Era Energy & Digital (NUAI) Stock Gets Fair Value Boost After Texas Data Center Lease - Yahoo Finance",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSEJiYWFkOVZkd1hySzRjZ2E5XzVGRkxxUXFWNkdtOS1wZmdlbGNwVW5JR0hTcXJOQzRNbGZ0MmJkMVNGWGctZXJNNjJoVlBfWUdiVnlMM2QzNHFZak5lUGJBZ0d1SF96UkNYZmZRYVpoMXVxYUFkaEpUVnR3LTZzWkw5clMySWxTTmd3Y09JX2VKY1VYQ0RxOW1B?oc=5",
-    "time": "11:20 PM"
+    "title": "NUAI Jan 2027 4.000 call (NUAI270122C00004000) stock price, news, quote and history - Yahoo Finance UK",
+    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB1dHo0MjdzQ3NuaG1HaGFZSmVDUDBRMXdTbHJrOVRJSFRrZWY2Y0ptZGFaT29pN2hsRnNES0VTZ2NDeXdEaFZ5TzNmaVZ6bjhrR2VWZS10RWRVWXBWeFRadFVEMU5LUQ?oc=5",
+    "time": "3:50 PM"
    },
    "latestPost": null,
    "latestFiling": {
@@ -323,13 +312,13 @@
    "ticker": "CLSK",
    "section": "trading",
    "class": "equity",
-   "pct": 7.4,
-   "last": 5.3,
-   "newsCount": 2,
+   "pct": -2.9,
+   "last": 5.1,
+   "newsCount": 3,
    "latestNews": {
-    "title": "Bitcoin Mining Difficulty Drops 5.9%, Set for First Annual Decline Since 2009",
-    "link": "https://www.cryptoprowl.com/releases/bitcoin-mining-difficulty-drops-59-set-for-first-annual-decline-since-2009-8548?.tsrc=rss",
-    "time": "3:16 PM"
+    "title": "CleanSpark (CLSK) Secures Texas Base Load Power, Is It Still A Bargain? - Simply Wall St",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd0dTVjNITjAwVHRVOVJoenJibG1EeWlzTFo0Z2ZiYjU4NWZ0VEtMRHN1Sm5nQTJ1cVBSRFpEbDNPZWVWS3Q5WXloVEt0elJrTl9NQXRyTS15ZXVrYVZCNkdVLVVyazJSYlh4ZFlISlhQS3JockFvTmlZdE9jcDBtWFhjV1hVWDQwMkJBczRaeGR1LWFwZ1RsQVMtWmRsR2RDbG5jaHR5TUdBSWNUd2JEbVRRbUh5aFFVWVRiT3J2bTJ3YW9DdXRv0gHMAUFVX3lxTE14Mlo0OWpFdVZ0aHhjMjkyVENQbFBwRUE2MlI2WVZuSllzbUpCOExwVy0tUlEwdGI0WHJnNjZYdWpwV2o0d1R1MDFqanlSS2tUOTBYT1RGUE9xdnhwd04xcW5SaEFVUUNCRFFBTF9BQS1ram1hWlc2Skg1R3BseDRaVndmZk9ubGRMSERZejhtZXVyMkhTNEI5a1I1ZWFyejRQV1JxV2FoRkdKcGJoZXB3M1JSQUc2LUY4UGdOZDhlOFJjOFozdjNGM3JZOQ?oc=5",
+    "time": "1:09 AM"
    },
    "latestPost": null,
    "latestFiling": {
@@ -344,13 +333,13 @@
    "ticker": "ASST",
    "section": "trading",
    "class": "equity",
-   "pct": 6,
-   "last": 12,
-   "newsCount": 3,
+   "pct": -4.3,
+   "last": 11.6,
+   "newsCount": 2,
    "latestNews": {
-    "title": "Strategy Pauses Bitcoin Buying to Fund $243 Million STRC Buyback, Strive Adds 94 BTC",
-    "link": "https://www.cryptoprowl.com/releases/strategy-pauses-bitcoin-buying-to-fund-243-million-strc-buyback-strive-adds-94-btc-8547?.tsrc=rss",
-    "time": "2:19 PM"
+    "title": "Asset Entities Seeks Approval for Strive Business Combination | ASST SEC Filing - Form 425 - StockTitan",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSVBTX094Z2t6TUpmbWdfaVI0NmYyZ1g1UkpySG5tLVlDbm8tUXpON08xNjJuSFB1ZC1Uc3lKV19jU3hLN1hWQlJmdVFta1dPdklMSWt3TUd6c1NBaDdXZkR4c2hpZ0NQbXR4Zzh3OTNWTURVdXNOYzZlTlhBcldib09fMm4xV1lfek5CY0U1V00yM0ZDWWtvbHNqd0piQTF1cTQxYXFrSGdhZDg0RS16SDB2VzcyV3BuS0Q4?oc=5",
+    "time": "6:49 AM"
    },
    "latestPost": null,
    "latestFiling": null,
@@ -360,14 +349,10 @@
    "ticker": "ABVX",
    "section": "trading",
    "class": "equity",
-   "pct": -2,
-   "last": 80.2,
-   "newsCount": 1,
-   "latestNews": {
-    "title": "European Equities Traded in the US as American Depositary Receipts Edge Higher Monday",
-    "link": "https://finance.yahoo.com/markets/stocks/articles/european-equities-traded-us-american-162558403.html?.tsrc=rss",
-    "time": "11:25 AM"
-   },
+   "pct": -0.5,
+   "last": 79,
+   "newsCount": 0,
+   "latestNews": null,
    "latestPost": null,
    "latestFiling": null,
    "stocktwits": null
@@ -376,8 +361,8 @@
    "ticker": "MLYS",
    "section": "trading",
    "class": "equity",
-   "pct": -1.8,
-   "last": 13.3,
+   "pct": -1.4,
+   "last": 13,
    "newsCount": 0,
    "latestNews": null,
    "latestPost": null,
@@ -388,13 +373,13 @@
    "ticker": "NVDA",
    "section": "macro",
    "class": "equity",
-   "pct": 0.7,
-   "last": 141.9,
+   "pct": -1.5,
+   "last": 139.7,
    "newsCount": 18,
    "latestNews": {
-    "title": "If You're Going to Buy Nvidia Stock Now, Here's How You Should Do It - The Motley Fool",
-    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSG9nRjhFMzVlbG9rYXVXNVEyTW4zdkFUX0dmSEt5MDlSWUxmVFFDN193LWhodzVxbVgtNlV1dVV4UjBxR05ZV2U1Nk95c2xXSDl3aGNKaUVob2pzdjk0M3dib2dCb09JM1h2ZzlKQ0tqREdXQ0pCMXJTT0pPVlV2T0lsZmJ5alFBVF9RRjFidmJxYlY4bC1kdHNBT3l2ajM1RGZ3alY4dzJOblFEMjI4?oc=5",
-    "time": "7:45 AM"
+    "title": "Nvidia Stock Is Down 41% From Its Peak. Here's the Price I'd Start Buying More. - The Motley Fool",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYXB0andfckFaY0pJR284OGZzQy1pdURsZjlFRDVVdWlsYmlEZG8ybWxROTlRcFhQSWRha3RvcTR5cDFKZEQwdEIta0RiTkNHdlQtalJCZTFJbjVfWmI4bUhlRkM3VWlsR21KYkxFYmdteS15MDVreVdVc2xuaUJPZVo2R19yd2ttVmdBbTFsY1FsR2R1X2haNHZWZXBUVV82ZUw1bnFpVjVfb2pRVnpnblRyRXFWQzlKRHNv?oc=5",
+    "time": "4:02 PM"
    },
    "latestPost": null,
    "latestFiling": null,
@@ -404,13 +389,13 @@
    "ticker": "XRP",
    "section": "macro",
    "class": "crypto",
-   "pct": -2.7,
-   "last": 0.8,
+   "pct": -3.5,
+   "last": 0.7,
    "newsCount": 10,
    "latestNews": {
-    "title": "Why is XRP still failing to beat $2 resistance from 2017? - CoinDesk",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY2k4WFZJaWxJQWZtc21GM19BVGxDdnJzRWNHSTJBQUdLUF8zaTJLWWhEYTc4b0tmOVhybDYwOE9UNmdXeGp2TVFqbktGeEp1VUpQNU9qUDh3VlQ4TTNsOHJIVjFyY1FIcDZYVGlxX3dPcU56c001YVU0M3RXZ0ZBaGJ2WTN3QU1FZGlEWGx0ZW5lZEJ3azlPYjhOSUpNZ0E5dzJyVlAtSGdBcEN6bWdUMnhR?oc=5",
-    "time": "12:31 AM"
+    "title": "XRP 5-Year Outlook: Is This Cryptocurrency Worth Buying Right Now? - The Motley Fool",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbksyQXgyeXp6OWJ2bnR3U1hIQkhuUkNaM0twd1NITXg0dGUzc3BKcU5DUEZuVmwzX1hRYjZ2RHZDbVVWV3ptSmhNbzh5LTRmWi1IbFlOVUZ2dURtd0x4VWtsRDRRNXdBcklRZjlHb3QyQnRtX0RYUzRXdVV2bXJTeXBSeFZxUm00YTBwQVJjRkU4UHdQVXVEaU1YT2hpZzFzVDFKRDFNaldDX1k?oc=5",
+    "time": "7:00 AM"
    },
    "latestPost": null,
    "latestFiling": null,
@@ -420,10 +405,14 @@
    "ticker": "TSSI",
    "section": "macro",
    "class": "equity",
-   "pct": 1.8,
-   "last": 5.5,
-   "newsCount": 0,
-   "latestNews": null,
+   "pct": -2.3,
+   "last": 5.4,
+   "newsCount": 2,
+   "latestNews": {
+    "title": "TSS to Present at Needham Growth Conference on Jan. 13 - StockTitan",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZXhua0U2Y2NwMFcwUktEVXREbzRzeGpFNEllNWlyeFJqbmtncVFQaHp6UFZlcEdySlA0cHJWTER3Y0VfN0pjOFZ5WlJTeHpHd3UtYkoxenJSREo5UHlRdFJzVkljZm1vSmlwOU1RTENsdFRQVHpTTkpBbkZtRFY2Vk5uVGJVSXVGMk5TMVI5bXFFdTluV2NfNmdPV3ZIQVBuZWxTTXVn?oc=5",
+    "time": "8:00 AM"
+   },
    "latestPost": null,
    "latestFiling": null,
    "stocktwits": null
@@ -432,13 +421,13 @@
    "ticker": "RKLB",
    "section": "macro",
    "class": "equity",
-   "pct": -5.6,
-   "last": 54.2,
-   "newsCount": 18,
+   "pct": -4.2,
+   "last": 54.1,
+   "newsCount": 17,
    "latestNews": {
-    "title": "Here's the Rocket Lab Stock Price I'd Expect in Late 2029 If Neutron Flies Regularly, and If It Doesn't - The Motley Fool",
-    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZG1hemV5MVpHbGJEZVp0STVWMFBIdWFhcXpYaHJDZkNDQVdFNWRjSEhfcGlwM1lGWU5IZHdDSGluRFJ0QXJZRHhjUkJILVd0bDZiME9JWHZfdGpULWxpc092SUhBajZsbnA5Q3I0ZDhvY2k2eXdtamc5M2E4WllfWlZad1luQk81TVhZVW1Kb1ZzcGd6NGJJdmxzVGsxcFNCYmwtN20xWHBZSXgyWHY4TVBOSGRocnZfamRuRjhzcU1QeDd3SzdGaHZ2ZkROdDlOZnBCTzNhUFFBYktZQ1E?oc=5",
-    "time": "8:24 AM"
+    "title": "If Wall Street Is Right, This Is Where Rocket Lab Stock Will Be at the End of 2027 - Yahoo Finance",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQWRvT0JzdDRWNWJzSDZTZDJ3a19tcV9RdktsYV9JTzd3bGRlNTZvNF9mVGVtREhCVGRHbGthMXdPUThUWktrTWRrclJMaDlUNWdNMGM3Mm9xRml6NnlHMFhxa05fNGJwWk8xcmtJbzc4NzVSVndfQ0pVT0t1dVZMTWVwbXFiYk92cVdpODJwa3lIWUFpYS1iOQ?oc=5",
+    "time": "7:31 AM"
    },
    "latestPost": null,
    "latestFiling": null,
@@ -448,13 +437,13 @@
    "ticker": "PLTR",
    "section": "macro",
    "class": "equity",
-   "pct": -0.5,
-   "last": 206.8,
-   "newsCount": 13,
+   "pct": -0.1,
+   "last": 208,
+   "newsCount": 15,
    "latestNews": {
-    "title": "Buying Palantir Stock Is A Bet Its Growth Lasts - Trefis",
-    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdGp0QjBlWWpTX0t4ckJlRTdkRnA1SDZCd0VROWZ3cUs4aTNMaVc2MXY0YkVjeFAzRmNUOU1MUGJad2xRLXZOUVN6OGZqTWNrMHZ5dUlpSGw2Ml9qenRzMzRpSjB4a2l3dFlrYVUxWlBlNTNyZUVXbV8yUGxxTEViaE9zZU85UkRyTGNsVWlaN1o4N2RLN09QVFRjUmlaRDVEbEhZdm1FN1ZjVkNW?oc=5",
-    "time": "5:52 AM"
+    "title": "Palantir Stock Is Up About Twelvefold in 3 Years. Here's What I Think It Will Be Worth in 3 More. - The Motley Fool",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcER1Y25RRXY1dDd0dHJObzk2bFllLXhoN29henItMlZGS2VfU2lOMGpLT3pPSnZFQlNlM1YxajJmbl8wMEV3YnZULXlhUnlHTk1EZ2NGcXdzZ05iOUJuYUh3dEs0S3dNa1lSa0tsZHJ4TzFjdUgxaFJqM205blV1SVhlRFRvT0tUWGRYZTFWSGxCOXZ1T1JHQjdDMkM1cmM1d0Q2WGpZME9MVTdUUGZpVjdENkM2Vk1wdjRQenFuYWFRWW5vb3dEYU5YUFRfZWNtckJMaw?oc=5",
+    "time": "3:41 AM"
    },
    "latestPost": null,
    "latestFiling": null,
@@ -464,13 +453,13 @@
    "ticker": "MSFT",
    "section": "macro",
    "class": "equity",
-   "pct": 0.8,
-   "last": 463.7,
-   "newsCount": 15,
+   "pct": -1.5,
+   "last": 459.7,
+   "newsCount": 14,
    "latestNews": {
-    "title": "Will Dividends and Buybacks Keep Microsoft Stock Appealing Amid Capex? - Nasdaq",
-    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQS3JyMEI2QWF6OENOOVY4VjNRdFZoZ01penZzYjhweUU3UTZYWW9iaDZ5T1ZtSVZUMkJyeWV5Vk9xNjVPM0FEV3pjcVh4TDFPdlNnVU44R3NjMHltMFNUeHVlcE5abVNxTjZvMHRMM1ZubUt3NXp0dnJhR3Z3MG1lT2pZMUdaT2VDUWhoNjZWX2dhaldVRTViSmRFMEhobkJFdjdF?oc=5",
-    "time": "8:52 AM"
+    "title": "$10,000 in Microsoft Stock vs. $10,000 in Amazon: Which Could Be Worth More by 2030? - 24/7 Wall St.",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZWZwSm05bUpGU3BQSnR3T3RBYXYxY0o5b2puWHNIYzdwYVhmSjBHOUktRkp4QzNjVE1DSUpKdXhySU5VZXE2cEV3cWdjaWpPZ19oZm5XQ2ZWV09zODJpMGM3MUFsdVJ1bm9ndnd1akFKQzl3NWhvdVdvZGNvQ2oxRGV0bkpjNDZLMEFJTkZKRnVCWWFKeHllUVFVNTN6ZE9QejFlNjA0WngtOWxFeXhkUUJRcG1nZG1nRVFaRFhR?oc=5",
+    "time": "10:03 AM"
    },
    "latestPost": null,
    "latestFiling": null,
@@ -480,14 +469,10 @@
    "ticker": "HIMS",
    "section": "macro",
    "class": "equity",
-   "pct": -4,
-   "last": 12.8,
-   "newsCount": 4,
-   "latestNews": {
-    "title": "Hims & Hers Is Down 81% From Its High, and 27% of the Float Is Betting on More Pain - 24/7 Wall St.",
-    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRFlDZG9mNVhndjBNZWNNNm9xbng4S2xuTG5MMzFLRmo0OXQ1M21XNTlUR0NXaDJUMlNrNFZNa0YwU2dCVFRKRnljcjV0b25RSjd1S2pETWF3N0pEamJjeGhSckd4Rko0Nlozc2xjOFJkT0dFVjNidHhsNEhQREZRZnZLNDEtRmhPcVpiQ0xBdW5STzJOaXJfUlJUT1UwelFrcEN6c3A0anFRMG5UR05ILTFaRk40Zml1MnVyRmtBZw?oc=5",
-    "time": "10:23 AM"
-   },
+   "pct": -5.4,
+   "last": 12.5,
+   "newsCount": 0,
+   "latestNews": null,
    "latestPost": null,
    "latestFiling": null,
    "stocktwits": null
@@ -496,13 +481,13 @@
    "ticker": "GOOGL",
    "section": "macro",
    "class": "equity",
-   "pct": 0.3,
-   "last": 290.2,
+   "pct": -2.5,
+   "last": 285.5,
    "newsCount": 18,
    "latestNews": {
-    "title": "Alphabet Inc Class C - Google",
-    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qaENJMk43cHBqSnI1OHF1S0ZZbEd2TDRra3dLQWRGeGp1V3N2Q0VpRDNwQWMtR0w2OFFOYVp3YTFjOWc0U0RiV3djcFU2azctLWE3VFZ5NWxGUVNkMDJWSVVRYjFfVXhW?oc=5",
-    "time": "12:23 PM"
+    "title": "Alphabet Stock Price Prediction: What Could GOOGL Be Worth by 2030? - Benzinga",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbUh0NTBaOTRDYkYwdmZLWlo0Nl94eVdLNUhYQlV5cDJGYWU5UnBjaHVOMFg5QUpQRFhDeVc0a3paMTBfQUlwTlNNcERRcjZ3Rm1nLXI3Qkc4OE9fY0Via25lZ2ZpaUJIXzJyY2xHYldXUzlfQXhOb0l1RFNlR2dsaUJzZmV0bXpwWjlJX0FUaVZaX2tLXzFGVDEtakFnbVBUUXFjUUp0RW9XbEdHOXVzZ3ZMVE5vbzFqbm5PdVZJQjFrX0I0TU5ONll4ZmY3dw?oc=5",
+    "time": "10:45 AM"
    },
    "latestPost": null,
    "latestFiling": null,
@@ -513,12 +498,12 @@
    "section": "macro",
    "class": "commodity",
    "pct": -1.1,
-   "last": 3607.5,
+   "last": 3563.2,
    "newsCount": 10,
    "latestNews": {
-    "title": "Gold, Silver Rate Today Live (December 28, 2026): Spot gold falls nearly 1% to $3,604.13 per ounce - The Times of India",
-    "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPNnJPU0lld0V4TnkxQXROUHA5WlFHM3VmN0liQjZLQ052a2pOQmdJS1hjbVNIMkRuMHFWVmtYb2lhSmFMVE0wRG1WOVhGcDIxZDF1YzRSQ19SZVhDZnoxZ2xXRE9FbURnSElsVS1aM3pEZXRjVGFCUGkyOUEzbVRRemcwekdWUU9tbmNFaWtmU2t6MUt6RmdVY2lHWDgwNkZ0Z3pMZnZrbnNNSEk3b1Q1aUY0TnQ3SzBWSU5icTFvRGpreTBIQ3JEV3Zmekdub01MQTJhTVpKN1Yxbm10aXIxMzRDUGpLNUpGRGFRMGFpRXB5dzlPUDBqWnF2a3F2TzJlcDRiUHBZZkxYczBmMnRXZHhndkY0Rkp0b05pMkRRSTdDMllLU3FyMmd6Q0V3djlqcGRWbk9jMGo0Z3VqUmQzNk9IaF9JcWFuUEliSm5TMTNZSG5xdTEtaHNqQ0d0NHB3TkRBbGUycXFMTU8z0gHyAkFVX3lxTFBHYnE1bDZ3eURvaUtHU3oyd0RJM2UxNXZpRmc0YVNxVWZVbW9hNmg5M1FxV0s1QmJENXlwTnV1R2ZVcHhJVG13VExjYkpVWnB2SHBPcVFXbWxwY203MTZBMEl1NEpOVE9fMkMza3k0Zi1iMFNYWEU5VkdOSDAyUHVJQnFndC0yZTU0S2ViTUItenk2aVd1U2RacHhCNTlISGFSeVZnR3dzVERNbHRRYjcwcVZWMkRaRHZfUmoybWdJVElQaHVLWDJIZFlkVm1UZlQwb052b0NzcWMwRHRzVnJQYVcxaXhzOUs5TGlXaGdodVE1ZzZDbU9IQW13U1NQMmFJSjdsMGRYaENaaGxMb2dVMEE1VlIwcURGYmlsY0Y4NWdJYXc5VC1OM28wUkd4WkFxTHNzUTR1N0JFeVpTRXdMTHFVSzg5QmNnd2lhaklwRFRuYXcyQXZrWW9ybW1UZUVDbDVpaEhrc1l2Q3JTSmZBcXc?oc=5",
-    "time": "3:35 PM"
+    "title": "Gold steady as traders eye Fed minutes; firm dollar, yields cap gains - Reuters",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5",
+    "time": "9:29 AM"
    },
    "latestPost": null,
    "latestFiling": null,
@@ -528,13 +513,13 @@
    "ticker": "BRENT",
    "section": "macro",
    "class": "commodity",
-   "pct": -0.1,
-   "last": 88.2,
+   "pct": -3,
+   "last": 87.5,
    "newsCount": 10,
    "latestNews": {
-    "title": "$80 Oil Could Be the New Normal in 2027 - Crude Oil Prices Today | OilPrice.com",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU25CcVN2U2xDaTFHc1lMYXNmeEdIZGF1R1ZBR0tGTmdnUEVJdVlDV2xZd3VoUFdUdlZJcGpia1libTlTeU9YejA1bWlMU2ZjZTZ1TUhLbl9ZWThBOUNRdE9BLWJoZjlRaFh2X3VKYmhhajRjQ2I0SFJYQ2Roc05FQ1pxVW9Fdk5rc1dCZllZT2pZZl8wd0VBaEdR0gGfAUFVX3lxTFA1dUlkd1JwNTNRQUZZZ3VyMU52UXU0TE5Pck1BaUI3LU5wYkRWLVd4NGxLRjhieVB4cnJHckctbURLU2FjQnBEVTdVcERzRzhiZ01mT1U0Z2UwSEhHa2l3ZWVsb2tIQzdfMEhVWkIzM29ndmwwOUdFY0tCbmh6anlOTGhBNW8xSzlTSURHaC1FWGlIdk1fRlJvd1IxOFZ0dw?oc=5",
-    "time": "5:00 AM"
+    "title": "'Barrels Beat Bullets': Crude Oil Prices May Crash 30% To $63 In 2027, PL Capital Says - NDTV Profit",
+    "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxONk5tWnpNTkJDSUY3alFJUjhldEtIZWI4Q2xnM19hU3RJSm5FRU9EQnpSMkNrSmU3UE9kTFNWa0U0RHhEb29YMVhkZjlMdktJMTRnbDN6eVE5VThJV3VNZE52Z3NJb2pfbHhTSkZzZXBNbnZCZGZtQmhrdUIzeF9sNlJVVnFDeFpadEVya1JCSGdPc1cwM1FzRDExTWI0bkw5bF9GT2RKQ3FNRU1LYTlxblFabVliZy1KTjNYallzeFRDdmJJZkJZWFpUUkg2N0FFZ2tVdmFFWWZ6RnVPOTRGWTIwTmdRVFItdlFRTjRRaFFGQkVqc0ZqMmpkeV9BQi1BSUZ1M2hWdURYNmxxRE5BbEI3dEk0MTlFSmVQanozb9IBpwJBVV95cUxQMTQyZDZMcTFtTG02X3VVQVBST2RXQzVBWDRFWVlyRU9GYU93d2ZicVlwcERZeUFkRnRrZ0YxQ2U5dVFvNGVVYm5SN0dDQ1JBandWWlpyN1lLLTdLRUpaUll6Y0FTSXBERnB5bzlEekp3SThLZWl1ZEw0eDBwMjVJVzVXUVNuRVBTaEVWWG5Kd1dQNG16Wm1OVWM1enQzOFByOFp0WGluUEswWFo2ampKY1dCd04wOUhYRW1aTThDZ3hiMDRES3BnVldtY25iUWJ6eW55VW1fYzlSbFpNTWdURnJSc1hHQS1DY2Y2T2I4ay11d0RFOW13Vk1sVkI4TWpwdGRxeW5wX2U0aTdaRHk0S2lEMWZsT25ZQndIU19wSzFHMDB2azlZ?oc=5",
+    "time": "4:40 AM"
    },
    "latestPost": null,
    "latestFiling": null,
@@ -545,12 +530,12 @@
    "section": "macro",
    "class": "commodity",
    "pct": -0.9,
-   "last": 80.2,
+   "last": 79.2,
    "newsCount": 10,
    "latestNews": {
-    "title": "Oil Prices Stabilize After U.S. Strikes on Cuba as Prospects for Iran Talks Offset Middle East Supply Risks - EnergyNow.com",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUkM4RzJ5LVRGMHlQb29wMFd2QWtmQ2V1amZwYWR4b1VBMmRaZmZWOE1JcXZ1aG85NFRleVdrS1pORGlvWnN1T0VMaUdibTJ2ZGZhV2JWM3F4dFV2OGJrOXdaYVR2YWFlODB0NThuX2o1dkdTWFpBUWg3SW04SE9iUUc2SlFjZy15MDZMQzUxUjFKX3A0aTdrU0N4b2VhOE1mRS1GbXgwSGJQNzM2TTdIa0xkOFJwSGMyQ1oycFNuUlZWZXdRNFA0OUVDQzNVVXdZQ01Z?oc=5",
-    "time": "6:26 AM"
+    "title": "Oil Prices Rebound as Strait of Hormuz Tanker Attacks Renew Global Supply Concerns - EnergyNow.com",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVnZOanpfYlVueVFhS2daQlNjOTF0cnVFdk9UelhtODIybUxGTXJFaGlMWlNucnBoaGlDVFVleE5BQVJPWVhVRFJqaW8wT1BDMlY5VEJPNlpUZWRFQ3dBYTNUREF4WDlremQxWXBvbkF6YzJKTWJ4RGx2SjVxNGJwemNOY1M2QU92OElKSm1GUzlPeHBmQUtRZnJmUG96ZEVOMVFvN0k4WGg2LS1oX3dHeExLQQ?oc=5",
+    "time": "6:29 AM"
    },
    "latestPost": null,
    "latestFiling": null,
@@ -1264,15 +1249,6 @@
   }
  ],
  "timeline": [
-  {
-   "t": 1784723052917,
-   "label": "Jul 22 2026 8:24 AM ET",
-   "cnn": 41,
-   "crypto": 33,
-   "stBull": null,
-   "regime": 42.9,
-   "composite": 39
-  },
   {
    "t": 1784730814620,
    "label": "Jul 22 2026 10:33 AM ET",
@@ -4863,6 +4839,15 @@
    "stBull": null,
    "regime": 66.7,
    "composite": 43.9
+  },
+  {
+   "t": 1798569025007,
+   "label": "Dec 29 2026 1:30 PM ET",
+   "cnn": 50,
+   "crypto": 12,
+   "stBull": null,
+   "regime": 50,
+   "composite": 37.3
   }
  ],
  "degraded": []
