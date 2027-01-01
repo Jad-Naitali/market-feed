@@ -1,51 +1,47 @@
 {
   "regime": {
     "label": "risk-off",
-    "tally": "4-3",
+    "tally": "4-2",
     "drivers": [
       "dollar strong",
       "defensives leading",
       "breadth narrow",
       "sentiment fear"
     ],
-    "on": 3,
+    "on": 2,
     "off": 4
   },
   "components": {
     "curve": {
-      "state": "normal",
-      "vote": "on",
-      "detail": "10y-2y 0.23pp (2y 4.83, 10y 5.06)",
-      "asOfMs": 1798588800000,
-      "status": "ok",
-      "raw": {
-        "spread": 0.23,
-        "y2": 4.83,
-        "y10": 5.06
-      }
+      "state": "unknown",
+      "vote": "abstain",
+      "detail": "curve feed unavailable",
+      "asOfMs": null,
+      "status": "error: HTTP 404",
+      "raw": {}
     },
     "dollar": {
       "state": "above 20d avg",
       "vote": "off",
-      "detail": "DXY 107.43 vs 20d avg 105.9",
+      "detail": "DXY 107.44 vs 20d avg 105.91",
       "asOfMs": 1798693200000,
       "status": "ok",
       "raw": {
-        "last": 107.43,
-        "avg": 105.9,
-        "gap": 1.52
+        "last": 107.44,
+        "avg": 105.91,
+        "gap": 1.54
       }
     },
     "vol": {
       "state": "contango",
       "vote": "on",
-      "detail": "VIX 19.08 vs VIX3M 20.37",
+      "detail": "VIX 17.69 vs VIX3M 19.8",
       "asOfMs": 1798727400000,
       "status": "ok",
       "raw": {
-        "vix": 19.08,
-        "vix3m": 20.37,
-        "diff": -1.29
+        "vix": 17.69,
+        "vix3m": 19.8,
+        "diff": -2.11
       }
     },
     "credit": {
@@ -63,35 +59,35 @@
     "rotation": {
       "state": "defensives leading",
       "vote": "off",
-      "detail": "defensives 5d -0.9% vs others -2%",
+      "detail": "defensives 5d -0.6% vs others -1.6%",
       "asOfMs": 1798727400000,
       "status": "ok",
       "raw": {
-        "defMedPct": -0.9,
-        "othMedPct": -2,
-        "diffPct": 1.1
+        "defMedPct": -0.6,
+        "othMedPct": -1.6,
+        "diffPct": 1
       }
     },
     "breadth": {
       "state": "below 20d avg",
       "vote": "off",
-      "detail": "RSP/SPY 0.2951 vs 20d avg 0.2978",
+      "detail": "RSP/SPY 0.2949 vs 20d avg 0.2978",
       "asOfMs": 1798727400000,
       "status": "ok",
       "raw": {
-        "ratio": 0.2951,
+        "ratio": 0.2949,
         "avg": 0.2978,
-        "gap": -0.0027
+        "gap": -0.0029
       }
     },
     "sentiment": {
       "state": "fear",
       "vote": "off",
-      "detail": "Fear&Greed 39 (fear)",
-      "asOfMs": 1798741378000,
+      "detail": "Fear&Greed 41 (fear)",
+      "asOfMs": 1798765200000,
       "status": "ok",
       "raw": {
-        "score": 39,
+        "score": 41,
         "rating": "fear"
       }
     }
@@ -104,19 +100,19 @@
         "asOfMs": 1798588800000
       },
       {
-        "name": "Hang Seng",
-        "pct": 1,
-        "asOfMs": 1798594200000
-      },
-      {
         "name": "DAX",
         "pct": 0.3,
         "asOfMs": 1798617600000
+      },
+      {
+        "name": "Hang Seng",
+        "pct": 0.2,
+        "asOfMs": 1798680600000
       }
     ],
     "rates": {
-      "impliedRate": 4.36,
-      "changeBp": -29.3,
+      "impliedRate": 4.07,
+      "changeBp": 0.2,
       "asOfMs": 1798693200000
     }
   },
@@ -1130,5 +1126,5 @@
   ],
   "lastDigestMs": 1781235171800,
   "primed": true,
-  "updatedMs": 1798741478457
+  "updatedMs": 1798829049744
 }
